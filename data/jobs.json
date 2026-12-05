@@ -21,13 +21,7 @@
    "yrs": 7,
    "yrsMax": 10,
    "deg": "B:construction",
-   "rq": [
-    "Establish the level of technical review required for the project, selecting appropriately qualified staff to perform the required reviews, and adherence to the QA/QC plan, as applicable",
-    "Bachelor's in Engineering, Construction Management or other related field within the Power & Energy Market",
-    "7-10 years of relevant post education experience",
-    "Minimum of 3 years applicable industry experience working and/or providing services for IOUs, IPPs, Co-Ops, Munis, etc",
-    "Minimum of 3 years of experience leading engineering and/or construction teams on medium to large electrical utility scale clients for high voltage and/or extra high voltage transmission…"
-   ],
+   "skChecked": "2026-12-05",
    "pay": [
     115200,
     171100,
@@ -39,9 +33,15 @@
     "pension",
     "leave"
    ],
-   "skChecked": "2026-12-05",
-   "fxChecked": "2026-12-05",
+   "rq": [
+    "Establish the level of technical review required for the project, selecting appropriately qualified staff to perform the required reviews, and adherence to the QA/QC plan, as applicable",
+    "Bachelor's in Engineering, Construction Management or other related field within the Power & Energy Market",
+    "7-10 years of relevant post education experience",
+    "Minimum of 3 years applicable industry experience working and/or providing services for IOUs, IPPs, Co-Ops, Munis, etc",
+    "Minimum of 3 years of experience leading engineering and/or construction teams on medium to large electrical utility scale clients for high voltage and/or extra high voltage transmission…"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-05",
    "fxV": 4,
    "firstSeen": "2026-12-05"
   },
@@ -62,6 +62,10 @@
    "yrs": 5,
    "yrsMax": 7,
    "deg": "B:civil,construction,pm",
+   "skChecked": "2026-12-05",
+   "ben": [
+    "hybrid"
+   ],
    "rq": [
     "Production of formal project status reports and other reports as required",
     "Bachelor’s degree in construction management, civil engineering, or applicable bachelor’s degree and or equivalent experience",
@@ -69,12 +73,8 @@
     "The ability to work effectively and collaboratively with the broader team",
     "Proficiency in Excel, Word, PowerPoint, Outlook, Procore, and construction project management tools"
    ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-05",
-   "fxChecked": "2026-12-05",
    "fx": 1,
+   "fxChecked": "2026-12-05",
    "fxV": 4,
    "firstSeen": "2026-12-05"
   },
@@ -95,6 +95,10 @@
    "yrs": 5,
    "yrsMax": 7,
    "deg": "B:qs,construction",
+   "skChecked": "2026-12-05",
+   "ben": [
+    "hybrid"
+   ],
    "rq": [
     "Software Specific Requirements: Primavera P6, Microsoft Project, Excel, Power BI (preferred)",
     "Certification Requirements: PMI-SP, PSP (AACE), or equivalent scheduling certification preferred",
@@ -102,12 +106,8 @@
     "Minimum 5-7 years of scheduling and project controls experience supporting large-scale construction projects",
     "Demonstrated expertise developing and managing Integrated Master Schedules utilizing Primavera P6"
    ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-05",
-   "fxChecked": "2026-12-05",
    "fx": 1,
+   "fxChecked": "2026-12-05",
    "fxV": 4,
    "firstSeen": "2026-12-05"
   },
@@ -1784,7 +1784,8 @@
    "fx": 1,
    "fxChecked": "2026-12-04",
    "fxV": 4,
-   "firstSeen": "2026-12-04"
+   "firstSeen": "2026-12-04",
+   "ap": 1
   },
   {
    "id": "aecom-744000165168059",
@@ -19672,37 +19673,6 @@
    "firstSeen": "2026-11-26"
   },
   {
-   "id": "keo-international-14915",
-   "title": "Planning Engineer",
-   "emp": "KEO International",
-   "type": "PMC",
-   "disc": "Planning",
-   "level": "Mid",
-   "city": "Riyadh",
-   "country": "Saudi Arabia",
-   "region": "GCC",
-   "url": "https://careers.keo.com/jobs/14915",
-   "posted": "2026-11-26",
-   "checked": "2026-12-05",
-   "sk": "1qd6q0exab",
-   "yrs": 10,
-   "deg": "B:engineering",
-   "skChecked": "2026-11-26",
-   "ben": [
-    "hybrid",
-    "training"
-   ],
-   "rq": [
-    "<!--ScriptorStartFragment--> Develop, implement, and maintain comprehensive project schedules using Primavera P6, ensuring alignment with project objectives and contractual milestones",
-    "To be successful in this dynamic opportunity, we envision that you will have a minimum of 10 years experience in a planning/scheduling role preferably in the GCC region",
-    "Experience in Microsoft Office, Primavera P6 and Microsoft Project applications and a Bachelor Degree in Engineering is essential"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-11-26",
-   "fxV": 4,
-   "firstSeen": "2026-11-26"
-  },
-  {
    "id": "keo-international-14916",
    "title": "Quantity Surveyor",
    "emp": "KEO International",
@@ -27456,45 +27426,6 @@
    "fxChecked": "2026-11-23",
    "fxV": 4,
    "firstSeen": "2026-11-23"
-  },
-  {
-   "id": "aecom-744000163090269",
-   "title": "Contract Administrator",
-   "emp": "AECOM",
-   "type": "PMC",
-   "disc": "Contracts",
-   "level": "Mid",
-   "city": "Riyadh",
-   "country": "Saudi Arabia",
-   "region": "GCC",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000163090269",
-   "posted": "2026-11-22",
-   "checked": "2026-12-05",
-   "sk": "1qe1v2aa6o",
-   "yrs": 10,
-   "deg": "B:engineering",
-   "skChecked": "2026-11-22",
-   "sector": [
-    "water"
-   ],
-   "ben": [
-    "medical",
-    "pension",
-    "leave",
-    "training",
-    "shares"
-   ],
-   "rq": [
-    "Maintain knowledge of relevant regulations, compliance requirements, and local Saudi Arabia standards applicable to contracts and ensure adherence throughout the contract lifecycle",
-    "**Required Qualifications:**",
-    "Bachelor's degree in Engineering or a related discipline",
-    "Minimum of 10 years of professional experience in contract administration, procurement, or project management",
-    "Proficiency with contract management software and Microsoft Office Suite (Word, Excel, PowerPoint)"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-11-22",
-   "fxV": 4,
-   "firstSeen": "2026-11-22"
   },
   {
    "id": "wsp-99797",
