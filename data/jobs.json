@@ -18,6 +18,10 @@
    "yrs": 7,
    "yrsMax": 10,
    "deg": "B:qs,construction",
+   "skChecked": "2026-12-16",
+   "elig": [
+    "chartered"
+   ],
    "rq": [
     "Develop and maintain project schedules in MS Project or Primavera P6, and track progress against milestones",
     "Degree in Engineering, Construction Management, Quantity Surveying or a related discipline, or equivalent project management experience",
@@ -25,8 +29,151 @@
     "A recognised PM qualification such as, PMP, PRINCE2 or APM PMQ",
     "Strong knowledge of project controls, cost forecasting, risk and change management"
    ],
-   "elig": [
-    "chartered"
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "wsp-trcr_2026-25959",
+   "title": "Senior GIS Project Manager",
+   "emp": "WSP",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Boston",
+   "country": "United States",
+   "region": "North America",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-25959",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "ci3yccmc2",
+   "yrs": 10,
+   "deg": "B",
+   "rq": [
+    "Minimum of 10 years of project management experience within the utility industry",
+    "A Bachelor's Degree in GIS, Geography, or a related field",
+    "Comprehensive knowledge of the Project Management Body of Knowledge (PMBOK) and established project management principles, methodologies, and best practices",
+    "Demonstrated ability to lead geographically distributed, multidisciplinary technical teams",
+    "Excellent organizational, analytical, decision-making, and problem-solving capabilities"
+   ],
+   "sector": [
+    "oilgas"
+   ],
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "wsp-101340",
+   "title": "Project Manager",
+   "emp": "WSP",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Columbia",
+   "country": "United States",
+   "region": "North America",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101340",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "ch8cypjb4",
+   "yrs": 5,
+   "yrsMax": 7,
+   "deg": "B:construction",
+   "rq": [
+    "Bachelor’s degree in engineering or relevant field or equivalent experience",
+    "5-7 years of experience in project/construction management involving municipal water and wastewater infrastructure",
+    "Experience with capital project delivery, including planning, design, permitting, construction, and closeout",
+    "Familiarity with wastewater collection systems, pumping stations, treatment facilities, and utility infrastructure improvements",
+    "Familiarity with the practices and principles of Design and Construction"
+   ],
+   "sector": [
+    "water"
+   ],
+   "pay": [
+    100800,
+    133600,
+    "USD",
+    "year"
+   ],
+   "ben": [
+    "medical",
+    "pension",
+    "leave"
+   ],
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "wsp-100721",
+   "title": "Experienced Project Manager - Buildings",
+   "emp": "WSP",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Ottawa",
+   "country": "Canada",
+   "region": "North America",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100721",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sector": [
+    "buildings"
+   ],
+   "sk": "349zsxcglc",
+   "deg": "B:mechanical,electrical,construction",
+   "rq": [
+    "With an unmatched breadth and depth of engineering, advisory and science-based expertise, our global minds unite to power local solutions",
+    "Connect Building Expertise with Confident Project Delivery",
+    "A bachelor's degree in mechanical or electrical engineering is preferred",
+    "Equivalent education and experience in engineering, engineering technology, construction management, or a related field will be considered",
+    "P.Eng. designation or PMP certification is an asset"
+   ],
+   "pay": [
+    92000,
+    121900,
+    "USD",
+    "year"
+   ],
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "wsp-101377",
+   "title": "Senior Project Manager - Team Lead",
+   "emp": "WSP",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Lethbridge",
+   "country": "Canada",
+   "region": "North America",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101377",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "chw26c7pc",
+   "deg": "B:civil,business",
+   "rq": [
+    "With an unmatched breadth and depth of engineering, advisory and science-based expertise, our global minds unite to power local solutions",
+    "Apply your civil engineering project management expertise to land development and municipal infrastructure, including subdivision development, drainage systems, utility networks…",
+    "Lead project financial performance through budgeting, forecasting, invoicing, and contract administration, oversee procurement and coordination of subconsultants and contractors…",
+    "Degree in Civil Engineering or a related discipline, with Professional Engineer (P.Eng.) designation in Alberta or eligibility",
+    "Progressive land development and municipal infrastructure design and project management experience, ideally within Alberta, with the ability to manage budgets, timelines…"
+   ],
+   "pay": [
+    126000,
+    166900,
+    "USD",
+    "year"
    ],
    "skChecked": "2026-12-16",
    "fxChecked": "2026-12-16",
@@ -53,13 +200,7 @@
    "sk": "ch8j7gef5",
    "yrs": 10,
    "deg": "B:construction,business",
-   "rq": [
-    "This position requires more than proficiency with scheduling software",
-    "Incorporate nuclear-specific engineering, licensing, regulatory, quality assurance, and inspection requirements into project schedules",
-    "Coordinate interfaces among engineering, procurement, construction, licensing, quality assurance, and commissioning organizations",
-    "Bachelor's degree in Engineering, Construction Management, Business, Finance, or a related field preferred",
-    "Minimum 10 years of progressively responsible experience in project planning and scheduling for major capital projects"
-   ],
+   "skChecked": "2026-12-16",
    "pay": [
     119600,
     213200,
@@ -70,6 +211,81 @@
     "medical",
     "pension",
     "leave"
+   ],
+   "rq": [
+    "This position requires more than proficiency with scheduling software",
+    "Incorporate nuclear-specific engineering, licensing, regulatory, quality assurance, and inspection requirements into project schedules",
+    "Coordinate interfaces among engineering, procurement, construction, licensing, quality assurance, and commissioning organizations",
+    "Bachelor's degree in Engineering, Construction Management, Business, Finance, or a related field preferred",
+    "Minimum 10 years of progressively responsible experience in project planning and scheduling for major capital projects"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "wsp-101241",
+   "title": "Environmental Project Manager",
+   "emp": "WSP",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Calgary",
+   "country": "Canada",
+   "region": "North America",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101241",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "cgzhmxtz8",
+   "deg": "B:business",
+   "rq": [
+    "With an unmatched breadth and depth of engineering, advisory and science-based expertise, our global minds unite to power local solutions",
+    "Bachelor’s degree in related field (sciences and/or Engineering)",
+    "Demonstrated experience in contaminated site assessments",
+    "Previous experience with soil and ground water sampling and remediation",
+    "Experience in the oil and gas sector will be an asset"
+   ],
+   "sector": [
+    "oilgas"
+   ],
+   "pay": [
+    78000,
+    104700,
+    "USD",
+    "year"
+   ],
+   "ben": [
+    "training"
+   ],
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "wsp-trcr_2026-25855",
+   "title": "Program Manager",
+   "emp": "WSP",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Cedar Rapids",
+   "country": "United States",
+   "region": "North America",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-25855",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "chw2qmn0g",
+   "yrs": 3,
+   "deg": "B",
+   "rq": [
+    "This role requires project management capabilities, experience coordinating land services activities, and the ability to manage multiple priorities while maintaining quality, safety…",
+    "Minimum of 3 years of project management experience",
+    "Bachelor's degree in a relevant field",
+    "Demonstrated ability to manage multiple projects, budgets, schedules, and project deliverables",
+    "Knowledge of project risk management, budget forecasting, and corrective action planning"
    ],
    "skChecked": "2026-12-16",
    "fxChecked": "2026-12-16",
@@ -96,12 +312,46 @@
    "sk": "ci3xsdfk0",
    "yrs": 10,
    "deg": "B:construction,pm",
+   "skChecked": "2026-12-16",
    "rq": [
     "Lead and manage business development initiatives including Requests for Qualifications and Requests for Proposals",
     "Have thorough knowledge of the company's contracts and understanding of all parties involved",
     "Candidate thrives in an extremely fast-paced and ever-changing environment requiring flexibility, pivoting…",
     "10+ years of experience in Project and/or Program Management and experience on large, engineering and/or construction projects",
     "Ability to work well with people from many different disciplines with varying degrees of technical experience"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "wsp-101376",
+   "title": "Project Manager",
+   "emp": "WSP",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Lethbridge",
+   "country": "Canada",
+   "region": "North America",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101376",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "wl0wdfk",
+   "deg": "B:business",
+   "rq": [
+    "With an unmatched breadth and depth of engineering, advisory and science-based expertise, our global minds unite to power local solutions",
+    "Combine technical expertise, project management, and client service to deliver a diverse portfolio of land development and municipal infrastructure projects",
+    "Support construction-phase services through RFIs, shop drawing reviews, progress certifications, field reviews, and resolution of site-related challenges",
+    "Project Management Institute PMP certification is an asset",
+    "Demonstrated ability to manage complex projects and navigate local planning and approval processes, with an understanding of land development, municipal standards, permitting…"
+   ],
+   "pay": [
+    92000,
+    121900,
+    "USD",
+    "year"
    ],
    "skChecked": "2026-12-16",
    "fxChecked": "2026-12-16",
@@ -128,13 +378,7 @@
    "sk": "ch7ds0iz8",
    "yrs": 10,
    "deg": "B:civil,mechanical,electrical",
-   "rq": [
-    "Adherence to proven processes and ability to develop new processes to standardize procedures",
-    "Bachelor’s degree (Electrical, Civil, Mechanical, Project Management or Construction Management), Engineering Technology, Physical Sciences, or a related technical discipline…",
-    "10+ years of relevant post education experience in a project management role within our industry",
-    "3+ years of EHV transmission level voltage project experience (115kV up to 500kV)",
-    "Highly proficient understanding of project delivery process and background and experience in project management"
-   ],
+   "skChecked": "2026-12-16",
    "pay": [
     120000,
     210000,
@@ -146,9 +390,15 @@
     "pension",
     "leave"
    ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
+   "rq": [
+    "Adherence to proven processes and ability to develop new processes to standardize procedures",
+    "Bachelor’s degree (Electrical, Civil, Mechanical, Project Management or Construction Management), Engineering Technology, Physical Sciences, or a related technical discipline…",
+    "10+ years of relevant post education experience in a project management role within our industry",
+    "3+ years of EHV transmission level voltage project experience (115kV up to 500kV)",
+    "Highly proficient understanding of project delivery process and background and experience in project management"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -168,6 +418,22 @@
    "sk": "11ezf7oav4",
    "yrs": 10,
    "deg": "B:civil,mechanical",
+   "skChecked": "2026-12-16",
+   "sector": [
+    "energy",
+    "oilgas"
+   ],
+   "pay": [
+    111200,
+    130000,
+    "USD",
+    "year"
+   ],
+   "ben": [
+    "medical",
+    "pension",
+    "leave"
+   ],
    "rq": [
     "This position provides technical expertise and project management leadership in air quality permitting, regulatory compliance, and environmental consulting",
     "The successful candidate will demonstrate technical knowledge of air quality regulations, effective project management capabilities…",
@@ -175,12 +441,40 @@
     "Minimum of 10 years of relevant professional experience in environmental consulting, air quality compliance, permitting, or related regulatory programs",
     "Professional Engineer (PE) license or relevant environmental professional certification"
    ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "wsp-trcr_2026-25058",
+   "title": "Air Quality Project Manager",
+   "emp": "WSP",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Seattle",
+   "country": "United States",
+   "region": "North America",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-25058",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "11eyfp49vk",
+   "yrs": 10,
+   "deg": "B:civil,mechanical",
+   "rq": [
+    "The successful candidate will provide technical expertise, manage client relationships, oversee project delivery…",
+    "Bachelor's degree in Chemical, Environmental, Mechanical, or Civil Engineering, Environmental Science, or a closely related discipline",
+    "Minimum of 10 years of relevant professional experience in environmental consulting, air quality compliance, permitting, or related regulatory programs",
+    "Demonstrated experience with federal and state air quality regulations and permitting programs, including Title V, New Source Review (NSR), Prevention of Significant Deterioration (PSD)…",
+    "Experience with environmental regulatory compliance programs, including the EPA Toxics Release Inventory (TRI) and applicable air emissions reporting requirements"
+   ],
    "sector": [
     "energy",
     "oilgas"
    ],
    "pay": [
-    111200,
+    103000,
     130000,
     "USD",
     "year"
@@ -211,13 +505,7 @@
    "checked": "2026-12-16",
    "sk": "71k6c35s",
    "deg": "B",
-   "rq": [
-    "Whether you are looking to develop your technical expertise or progress into a leadership role, this is an opportunity to work on some of the UK's most significant infrastructure programmes…",
-    "Essential MRICS, AssocRICS, MCICES or currently working towards a relevant professional qualification",
-    "For senior-level applicants, demonstrable experience of project leadership, team management and successful project delivery",
-    "An alternative relevant professional qualification or progression towards one",
-    "Demonstrable Quantity Surveying, Cost Management or Commercial Management experience within infrastructure, utilities, defence, energy, transport, industrial or public sector environments"
-   ],
+   "skChecked": "2026-12-16",
    "elig": [
     "chartered"
    ],
@@ -228,9 +516,15 @@
    "ben": [
     "training"
    ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
+   "rq": [
+    "Whether you are looking to develop your technical expertise or progress into a leadership role, this is an opportunity to work on some of the UK's most significant infrastructure programmes…",
+    "Essential MRICS, AssocRICS, MCICES or currently working towards a relevant professional qualification",
+    "For senior-level applicants, demonstrable experience of project leadership, team management and successful project delivery",
+    "An alternative relevant professional qualification or progression towards one",
+    "Demonstrable Quantity Surveying, Cost Management or Commercial Management experience within infrastructure, utilities, defence, energy, transport, industrial or public sector environments"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -250,13 +544,13 @@
    "sk": "cgzhxklq8",
    "yrs": 8,
    "deg": "B:civil",
+   "skChecked": "2026-12-16",
    "rq": [
     "Degree in Civil Engineering",
     "8+ years of Total Experience in Highrise /Residential building projects"
    ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -279,12 +573,121 @@
    "sk": "1qcxdxup6o",
    "yrs": 15,
    "deg": "B:business",
+   "skChecked": "2026-12-16",
    "rq": [
     "This project, based in Saudi Arabia, requires a skilled professional with a background in railway or metro projects, particularly with experience in the GCC region",
     "Your expertise will be instrumental in ensuring the successful execution of this project",
     "Bachelor's degree in Law, Business Administration, or a related field",
     "Minimum 15 years of experience in contract administration, with a focus on railway or metro projects",
     "Proven experience in a managerial role, leading and mentoring a team"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "aecom-744000167466470",
+   "title": "Fachprojektleiter (m/w/d) Naturschutz",
+   "emp": "AECOM",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Stuttgart",
+   "country": "Germany",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000167466470",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "b33k9h7sao",
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "aecom-744000167469000",
+   "title": "Fachprojektleiter (m/w/d) Naturschutz",
+   "emp": "AECOM",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Chemnitz",
+   "country": "Germany",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000167469000",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "b33k9h7sao",
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "aecom-744000167464634",
+   "title": "Fachprojektleiter (m/w/d) Naturschutz",
+   "emp": "AECOM",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Frankfurt am Main",
+   "country": "Germany",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000167464634",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "b33k9h7sao",
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "aecom-744000167464854",
+   "title": "Fachprojektleiter (m/w/d) Naturschutz",
+   "emp": "AECOM",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Hamburg",
+   "country": "Germany",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000167464854",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "b33k9h7sao",
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "aecom-744000167467409",
+   "title": "Subcontracts Administrator",
+   "emp": "AECOM",
+   "type": "PMC",
+   "disc": "Contracts",
+   "level": "Mid",
+   "city": "City of Taguig",
+   "country": "Philippines",
+   "region": "Asia Pacific",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000167467409",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "102j7r4",
+   "deg": "B",
+   "sector": [
+    "water"
+   ],
+   "ben": [
+    "medical",
+    "leave",
+    "training"
    ],
    "skChecked": "2026-12-16",
    "fxChecked": "2026-12-16",
@@ -308,13 +711,7 @@
    "sk": "cgzjk8k5s",
    "yrs": 2,
    "deg": "B:engineering",
-   "rq": [
-    "Developing knowledge of accounting principles",
-    "Developing ability to use drawings and specifications",
-    "Develops knowledge of earned value concepts, principles and methodology",
-    "Develops knowledge of scope control and change management",
-    "Bachelor’s Degree in Economy/ Economical Engineering/ Engineering/ Information Technology"
-   ],
+   "skChecked": "2026-12-16",
    "sector": [
     "water",
     "energy"
@@ -326,9 +723,15 @@
     "training",
     "shares"
    ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
+   "rq": [
+    "Developing knowledge of accounting principles",
+    "Developing ability to use drawings and specifications",
+    "Develops knowledge of earned value concepts, principles and methodology",
+    "Develops knowledge of scope control and change management",
+    "Bachelor’s Degree in Economy/ Economical Engineering/ Engineering/ Information Technology"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -348,13 +751,7 @@
    "sk": "coqp5ui38",
    "yrs": 10,
    "deg": "B:civil,qs",
-   "rq": [
-    "We are seeking a highly skilled and detail-oriented Quantity Surveyor with experience in infrastructure projects, providing expertise across surveying, cost management…",
-    "The role involves conducting accurate land and site surveys, preparing cost estimates and CESMM-based BoQs, managing FIDIC contracts, evaluating variations and claims…",
-    "Administer contracts (preferably FIDIC )",
-    "Issue Defects Liability Certificates",
-    "Minimum 10 years of Quantity Surveying experience"
-   ],
+   "skChecked": "2026-12-16",
    "elig": [
     "chartered"
    ],
@@ -368,48 +765,15 @@
     "training",
     "shares"
    ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "aecom-744000167420549",
-   "title": "Transportation Planner",
-   "emp": "AECOM",
-   "type": "PMC",
-   "disc": "Planning",
-   "level": "Mid",
-   "city": "Gurgaon",
-   "country": "India",
-   "region": "Asia Pacific",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000167420549",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "sk": "9zlds",
-   "yrs": 10,
-   "deg": "B:civil",
    "rq": [
-    "An experienced Senior Transport Planner with 10+ years of relevant experience in transportation planning, traffic engineering, and highway and road infrastructure projects",
-    "The candidate should have expertise in traffic studies, transport modelling, feasibility studies, and planning of highways, expressways, and urban road networks",
-    "Minimum 10 years of relevant experience in transportation planning, preferably focused on highways, expressways, and road infrastructure projects",
-    "Strong experience in traffic engineering, transportation planning, and traffic demand forecasting",
-    "Experience in highway feasibility studies, corridor planning, and DPR preparation"
+    "We are seeking a highly skilled and detail-oriented Quantity Surveyor with experience in infrastructure projects, providing expertise across surveying, cost management…",
+    "The role involves conducting accurate land and site surveys, preparing cost estimates and CESMM-based BoQs, managing FIDIC contracts, evaluating variations and claims…",
+    "Administer contracts (preferably FIDIC )",
+    "Issue Defects Liability Certificates",
+    "Minimum 10 years of Quantity Surveying experience"
    ],
-   "sector": [
-    "water"
-   ],
-   "ben": [
-    "medical",
-    "pension",
-    "leave",
-    "training",
-    "shares"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -428,13 +792,7 @@
    "checked": "2026-12-16",
    "sk": "dndxgy1hc",
    "deg": "B:civil,construction,pm",
-   "rq": [
-    "You will bring demonstrable experience of managing infrastructure projects from inception through to completion, coordinating multidisciplinary teams, consultants…",
-    "The successful candidate will have a understanding of infrastructure project delivery, construction and contract management, together with experience administering NEC contracts (NEC3/NEC4)",
-    "Demonstrate a sound understanding of NEC contract forms, including NEC3 and NEC4, and their application to infrastructure and construction projects",
-    "As the successful candidate, you will bring extensive experience managing and delivering complex civil engineering and utilities infrastructure projects…",
-    "Academic qualifications: A degree in Civil Engineering, Construction Management, Project Management or a related engineering discipline"
-   ],
+   "skChecked": "2026-12-16",
    "elig": [
     "chartered"
    ],
@@ -445,9 +803,15 @@
    "ben": [
     "hybrid"
    ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
+   "rq": [
+    "You will bring demonstrable experience of managing infrastructure projects from inception through to completion, coordinating multidisciplinary teams, consultants…",
+    "The successful candidate will have a understanding of infrastructure project delivery, construction and contract management, together with experience administering NEC contracts (NEC3/NEC4)",
+    "Demonstrate a sound understanding of NEC contract forms, including NEC3 and NEC4, and their application to infrastructure and construction projects",
+    "As the successful candidate, you will bring extensive experience managing and delivering complex civil engineering and utilities infrastructure projects…",
+    "Academic qualifications: A degree in Civil Engineering, Construction Management, Project Management or a related engineering discipline"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -466,13 +830,7 @@
    "checked": "2026-12-16",
    "sk": "sbe5jy0w",
    "deg": "B:qs,construction,architecture",
-   "rq": [
-    "This is an excellent opportunity for a project management professional with a track record of delivering capital projects, ideally within the public sector",
-    "As the successful candidate, you will have proven experience managing the delivery of complex construction projects and will possess the following qualifications, skills, and experience",
-    "Degree qualification in Construction Management, Engineering, Quantity Surveying, Architecture, or a related discipline",
-    "Professional membership of a recognised institution, such as Chartered Engineer, Chartered Surveyor, Chartered Builder, or equivalent",
-    "Significant experience in project management and the delivery of complex capital projects, preferably within a construction consultancy environment"
-   ],
+   "skChecked": "2026-12-16",
    "elig": [
     "chartered"
    ],
@@ -482,9 +840,15 @@
    "ben": [
     "hybrid"
    ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
+   "rq": [
+    "This is an excellent opportunity for a project management professional with a track record of delivering capital projects, ideally within the public sector",
+    "As the successful candidate, you will have proven experience managing the delivery of complex construction projects and will possess the following qualifications, skills, and experience",
+    "Degree qualification in Construction Management, Engineering, Quantity Surveying, Architecture, or a related discipline",
+    "Professional membership of a recognised institution, such as Chartered Engineer, Chartered Surveyor, Chartered Builder, or equivalent",
+    "Significant experience in project management and the delivery of complex capital projects, preferably within a construction consultancy environment"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -503,13 +867,7 @@
    "checked": "2026-12-16",
    "sk": "sbe5jy0w",
    "deg": "B:qs,construction,architecture",
-   "rq": [
-    "This is an excellent opportunity for an experienced project management professional with a track record of delivering complex capital projects, ideally within the public sector",
-    "As the successful candidate, you will have proven experience managing the delivery of complex construction projects and will possess the following qualifications, skills, and experience",
-    "Degree qualification in Construction Management, Engineering, Quantity Surveying, Architecture, or a related discipline",
-    "Professional membership of a recognised institution, such as Chartered Engineer, Chartered Surveyor, Chartered Builder, or equivalent",
-    "Significant experience in project management and the delivery of complex capital projects, preferably within a construction consultancy environment"
-   ],
+   "skChecked": "2026-12-16",
    "elig": [
     "chartered"
    ],
@@ -519,9 +877,15 @@
    "ben": [
     "hybrid"
    ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
+   "rq": [
+    "This is an excellent opportunity for an experienced project management professional with a track record of delivering complex capital projects, ideally within the public sector",
+    "As the successful candidate, you will have proven experience managing the delivery of complex construction projects and will possess the following qualifications, skills, and experience",
+    "Degree qualification in Construction Management, Engineering, Quantity Surveying, Architecture, or a related discipline",
+    "Professional membership of a recognised institution, such as Chartered Engineer, Chartered Surveyor, Chartered Builder, or equivalent",
+    "Significant experience in project management and the delivery of complex capital projects, preferably within a construction consultancy environment"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -540,6 +904,13 @@
    "checked": "2026-12-16",
    "sk": "99y2igw",
    "deg": "B:construction,architecture",
+   "skChecked": "2026-12-16",
+   "sector": [
+    "water"
+   ],
+   "ben": [
+    "hybrid"
+   ],
    "rq": [
     "As the successful candidate, you will have experience supporting and managing the delivery of construction projects and will possess the following qualifications, skills and experience",
     "Degree-level qualification in Construction Management, Engineering, Architecture, Quantity Surveying or a related discipline",
@@ -547,15 +918,8 @@
     "Excellent programme management, organisational and problem-solving skills",
     "You will help us foster a safe and respectful workplace, where we invite everyone to bring their whole selves to work using their unique talents…"
    ],
-   "sector": [
-    "water"
-   ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -574,13 +938,7 @@
    "checked": "2026-12-16",
    "sk": "sbiw07wg",
    "deg": "B:qs,construction,architecture",
-   "rq": [
-    "As the successful candidate, you will have experience supporting and managing the delivery of construction projects and will possess the following qualifications, skills and experience",
-    "Degree qualification in Construction Management, Engineering, Quantity Surveying, Architecture or a related discipline",
-    "Membership of a recognised professional institution, or working towards professional accreditation (e.g. Chartered Engineer, Chartered Surveyor, Chartered Builder or equivalent)",
-    "Experience in project management and the delivery of capital projects, ideally within a construction consultancy environment",
-    "Good commercial awareness, with the ability to monitor project costs, budgets, programme performance and overall project progress"
-   ],
+   "skChecked": "2026-12-16",
    "elig": [
     "chartered"
    ],
@@ -590,9 +948,15 @@
    "ben": [
     "hybrid"
    ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
+   "rq": [
+    "As the successful candidate, you will have experience supporting and managing the delivery of construction projects and will possess the following qualifications, skills and experience",
+    "Degree qualification in Construction Management, Engineering, Quantity Surveying, Architecture or a related discipline",
+    "Membership of a recognised professional institution, or working towards professional accreditation (e.g. Chartered Engineer, Chartered Surveyor, Chartered Builder or equivalent)",
+    "Experience in project management and the delivery of capital projects, ideally within a construction consultancy environment",
+    "Good commercial awareness, with the ability to monitor project costs, budgets, programme performance and overall project progress"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -613,13 +977,7 @@
    "yrs": 2,
    "yrsMax": 5,
    "deg": "B:civil",
-   "rq": [
-    "A Planning Engineer with experience in planning, scheduling, and monitoring infrastructure projects, preferably in Ports & Marine",
-    "Assist in preparing and updating project schedules using Primavera P6 or MS Project",
-    "Additional certification in Primavera P6 or Project Management will be an advantage",
-    "2–5 years of experience in project planning and scheduling",
-    "Experience in Ports & Marine projects will be preferred"
-   ],
+   "skChecked": "2026-12-16",
    "sector": [
     "water"
    ],
@@ -630,6 +988,49 @@
     "training",
     "shares"
    ],
+   "rq": [
+    "A Planning Engineer with experience in planning, scheduling, and monitoring infrastructure projects, preferably in Ports & Marine",
+    "Assist in preparing and updating project schedules using Primavera P6 or MS Project",
+    "Additional certification in Primavera P6 or Project Management will be an advantage",
+    "2–5 years of experience in project planning and scheduling",
+    "Experience in Ports & Marine projects will be preferred"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167531620",
+   "title": "Project Manager - Construction Management",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "San Francisco",
+   "country": "United States",
+   "region": "North America",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167531620",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "chg9d5cls",
+   "deg": "B:construction,architecture,business",
+   "rq": [
+    "For more than 75 years we’ve been helping to deliver transformational programmes across the real estate, infrastructure and natural resources sectors…",
+    "It’s how we’ve made the difference for more than 75 years",
+    "The ideal project manager will be driven to provide our clients with excellent service",
+    "Production of formal project status reports and other reports as required",
+    "Bachelor’s degree in construction management, architecture, engineering or field related to construction"
+   ],
+   "pay": [
+    130000,
+    150000,
+    "USD",
+    "year"
+   ],
+   "ben": [
+    "hybrid"
+   ],
    "skChecked": "2026-12-16",
    "fxChecked": "2026-12-16",
    "fx": 1,
@@ -637,134 +1038,29 @@
    "firstSeen": "2026-12-16"
   },
   {
-   "id": "turner-and-townsend-744000167448329",
-   "title": "Risk Engineer",
+   "id": "turner-and-townsend-744000167530009",
+   "title": "Senior Cost Manager - Data Center Construction",
    "emp": "Turner & Townsend",
    "type": "PMC",
-   "disc": "Risk",
-   "level": "Mid",
-   "city": "Eunice",
+   "disc": "Cost & Commercial",
+   "level": "Manager",
+   "city": "Indianapolis",
    "country": "United States",
    "region": "North America",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167448329",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167530009",
    "posted": "2026-12-16",
    "checked": "2026-12-16",
-   "sk": "ch0iii48w",
+   "sector": [
+    "datacentre"
+   ],
+   "sk": "cogtnfe2o",
    "deg": "B:qs,construction",
    "rq": [
-    "**Ability to work onsite in Eunice, New Mexico daily",
-    "Bachelor’s degree in construction management, cost management, quantity surveying, engineering or field related to construction",
-    "Demonstrated experience within a Program Management or Program Controls environment",
-    "Deep knowledge and experience with risk identification, facilitation and techniques",
-    "Proficient in process mapping, root causes analysis, problem solving, and value-stream mapping"
-   ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "turner-and-townsend-744000167442929",
-   "title": "Cost Manager - Real Estate",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Manager",
-   "city": "Cambridge",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167442929",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "sk": "7gcy5vcw",
-   "deg": "B:qs",
-   "rq": [
-    "Our projects range from complex small-scale initiatives to large new builds, each presenting unique challenges and requiring sector expertise",
-    "Manage tendering, pre-qualification, tender list, preliminaries, analysis, and reports",
-    "Degree qualified in Quantity Surveying",
-    "MRICS qualified or working towards",
-    "UK Cost Management experience within the Real Estate/Property sector"
-   ],
-   "elig": [
-    "chartered"
-   ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "turner-and-townsend-744000167442779",
-   "title": "Cost Manager - Real Estate",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Manager",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167442779",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "sk": "7gcy5vcw",
-   "deg": "B:qs",
-   "rq": [
-    "Our projects range from complex small-scale initiatives to large new builds, each presenting unique challenges and requiring sector expertise",
-    "Manage tendering, pre-qualification, tender list, preliminaries, analysis, and reports",
-    "Degree qualified in Quantity Surveying",
-    "MRICS qualified or working towards",
-    "UK Cost Management experience within the Real Estate/Property sector"
-   ],
-   "elig": [
-    "chartered"
-   ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "turner-and-townsend-744000167442599",
-   "title": "Cost Manager - Hi-Tech & Manufacturing",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Manager",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167442599",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "sector": [
-    "industrial"
-   ],
-   "sk": "7hcr0q9s",
-   "deg": "B",
-   "rq": [
     "Our clients value our proactive approach, depth of expertise, integrity and the quality we deliver",
-    "Ideally Degree qualified in one of the following fields: construction, cost management or Quantity surveying",
-    "MRICS Qualification preferred and/or relevant experience",
-    "Good knowledge of construction industry technical matters, such as different procurement routes, value management and value engineering",
-    "Experience of working in Education sector projects would be advantageous"
-   ],
-   "elig": [
-    "chartered"
-   ],
-   "ben": [
-    "hybrid"
+    "Preparing documents as required by the team",
+    "Has excellent interpersonal skills and great communication",
+    "A minimum of 7 years’ experience working in a construction cost management role",
+    "College and/or post-graduate degree in construction management, cost management, quantity surveying, engineering or field related to construction"
    ],
    "skChecked": "2026-12-16",
    "fxChecked": "2026-12-16",
@@ -773,533 +1069,27 @@
    "firstSeen": "2026-12-16"
   },
   {
-   "id": "turner-and-townsend-744000167442449",
-   "title": "Senior Cost Manager - Hi-Tech & Manufacturing",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Manager",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167442449",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "sector": [
-    "industrial"
-   ],
-   "sk": "7hcgpwcg",
-   "deg": "B:qs",
-   "rq": [
-    "Our clients value our proactive approach, depth of expertise, integrity and the quality we deliver",
-    "Degree-qualified in Quantity Surveying",
-    "MRICS qualified, or committed to working towards chartership",
-    "UK Cost Management experience within the Real Estate/Property sector, ideally residential",
-    "Ability to undertake and hold a suitable level of UK government security clearance for wider real estate projects"
-   ],
-   "elig": [
-    "chartered"
-   ],
-   "ben": [
-    "hybrid",
-    "training"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "turner-and-townsend-744000167441274",
-   "title": "Cost Manager - Commercial Occupier - Fit Out",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Manager",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167441274",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "sk": "4xds0smplow",
-   "deg": "D",
-   "rq": [
-    "Our clients value our proactive approach, depth of expertise, integrity and the quality we deliver",
-    "Experience in delivering high quality cost management / quantity surveying services on Cat A and Cat B fit out projects for corporate clients",
-    "Advanced utilization and application of Microsoft excel for the creation of cost models",
-    "Ability to successfully manage and prioritise more than one project at a time",
-    "Working towards a professional qualification (RICS or similar)"
-   ],
-   "sector": [
-    "aviation"
-   ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "turner-and-townsend-744000167442309",
-   "title": "Senior Cost Manager - Commercial Occupier - Fit Out",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Manager",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167442309",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "sk": "13f1k2zt5x5g",
-   "deg": "B:qs",
-   "rq": [
-    "Our clients value our proactive approach, depth of expertise, integrity and the quality we deliver",
-    "Advanced proficiency in Microsoft Excel, including the development of complex cost models and financial analysis tools",
-    "Ability to successfully manage multiple commissions, stakeholders, and competing priorities within a fast-paced environment",
-    "Chartered status (MRICS) or working towards chartership is preferred",
-    "Degree-qualified (Quantity Surveying, Commercial Management, or a related discipline) or equivalent experience"
-   ],
-   "elig": [
-    "chartered"
-   ],
-   "ben": [
-    "hybrid",
-    "training"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "turner-and-townsend-744000167441490",
-   "title": "Cost Manager - Retail",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Manager",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167441490",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "sk": "71lm2o00",
-   "deg": "B:qs",
-   "rq": [
-    "Our clients value our proactive approach, depth of expertise, integrity and the quality we deliver",
-    "Degree qualified and professionally accredited in Quantity Surveying, Cost Management, Construction, Engineering, Surveying, Architecture, or a related discipline",
-    "MRICS or equivalent professional qualification preferred"
-   ],
-   "elig": [
-    "chartered"
-   ],
-   "ben": [
-    "hybrid",
-    "training"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "turner-and-townsend-744000167437736",
-   "title": "Cost Manager / Senior Cost Manager (MEP) - Real Estate",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Manager",
-   "city": "Cambridge",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167437736",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "sk": "4xdrpxolpmo",
-   "deg": "D:qs,business",
-   "rq": [
-    "Professionally qualified (RICS or equivalent), or actively working towards chartership",
-    "Degree or HNC qualification in Quantity Surveying, Construction Economics, Engineering, or a related discipline",
-    "Ability to review payment applications and provide valuation recommendations",
-    "Ability to proactively engage with clients, contractors and project teams to achieve successful project outcomes"
-   ],
-   "ben": [
-    "hybrid",
-    "training"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "turner-and-townsend-744000167437746",
-   "title": "Cost Manager / Senior Cost Manager (MEP) - Real Estate",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Manager",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167437746",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "sk": "4xdrpxolpmo",
-   "deg": "D:qs,business",
-   "rq": [
-    "Professionally qualified (RICS or equivalent), or actively working towards chartership",
-    "Degree or HNC qualification in Quantity Surveying, Construction Economics, Engineering, or a related discipline",
-    "Ability to review payment applications and provide valuation recommendations",
-    "Ability to proactively engage with clients, contractors and project teams to achieve successful project outcomes"
-   ],
-   "ben": [
-    "hybrid",
-    "training"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "turner-and-townsend-744000167438529",
-   "title": "Associate Director (Cost Manager) - Real Estate Fit Out",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Director",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167438529",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "sk": "7hcgpwcg",
-   "yrs": 8,
-   "deg": "B:qs",
-   "rq": [
-    "Set a clear strategy and ambition for the team, leading inclusively to leverage the variety of perspectives, insights, and knowledge of our people",
-    "Manage tendering, pre-qualification, tender list, preliminaries, analysis, and reports",
-    "8+ years’ experience in cost management",
-    "Degree qualified in Quantity Surveying",
-    "UK Cost Management experience within the Real Estate/Property sector"
-   ],
-   "elig": [
-    "chartered"
-   ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "turner-and-townsend-744000167438229",
-   "title": "Cost Manager / Senior Cost Manager - Life Sciences",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Manager",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167438229",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "sk": "7hdunv9c",
-   "deg": "B",
-   "rq": [
-    "Ideally Degree qualified in one of the following fields: construction, cost management or Quantity surveying",
-    "MRICS Qualification preferred and/or relevant experience",
-    "Good knowledge of construction industry technical matters, such as different procurement routes, value management and value engineering",
-    "Experience of working in Education sector projects would be advantageous"
-   ],
-   "elig": [
-    "chartered"
-   ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "turner-and-townsend-744000167437075",
-   "title": "Senior Cost Manager - Data Centre (CSA)",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Manager",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167437075",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "sector": [
-    "datacentre"
-   ],
-   "sk": "7hcqphq8",
-   "deg": "B:qs",
-   "rq": [
-    "Degree qualified in Quantity Surveying",
-    "MRICS qualified or working towards",
-    "UK Cost Management experience within the Real Estate/Property sector",
-    "Excellent communication skills and client facing"
-   ],
-   "elig": [
-    "chartered"
-   ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "turner-and-townsend-744000167436900",
-   "title": "Senior MEP Cost Manager - Data Centre",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Manager",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167436900",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "sector": [
-    "datacentre"
-   ],
-   "sk": "cojsheb5s",
-   "deg": "B:qs",
-   "rq": [
-    "Bachelor's degree in Quantity Surveying, Engineering, or a related field",
-    "Professional certification from a recognised body such as RICS",
-    "Advanced knowledge of MEP systems and data centre infrastructure",
-    "Proficiency in cost estimation software (e.g., CostX,)",
-    "Excellent communication and negotiation skills"
-   ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "turner-and-townsend-744000167435725",
-   "title": "Project Director (Cost Management) - Data Centre (CSA)",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Project Management",
-   "level": "Director",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167435725",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "sector": [
-    "datacentre"
-   ],
-   "sk": "71lkiha8",
-   "yrs": 12,
-   "deg": "B:qs",
-   "rq": [
-    "Champion value optimisation and commercial excellence, ensuring outstanding client outcomes",
-    "12+ years’ experience in cost management",
-    "Degree qualified in Quantity Surveying",
-    "UK Cost Management experience within the Real Estate/Property sector",
-    "Excellent communication skills and client-facing abilities"
-   ],
-   "elig": [
-    "chartered"
-   ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "turner-and-townsend-744000167437169",
-   "title": "Senior MEP Cost Manager - Health & Life Sciences",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Manager",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167437169",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "sk": "jrc9se8",
-   "deg": "B",
-   "rq": [
-    "Ability to successfully manage and prioritise more than one project at a time",
-    "Experience in delivering MEP elements of work for clients",
-    "Excellent people person and great communicator, both client facing and team based"
-   ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "turner-and-townsend-744000167435765",
-   "title": "Cost Manager - Central & Local Government",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Manager",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167435765",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "sk": "4xds1t9ro5c",
-   "deg": "D",
-   "rq": [
-    "Experience in Cost Management, Contract Management (JCT and NEC), Procurement, and Risk Management",
-    "Knowledge of cost planning, estimating, valuation, reporting, and change control processes",
-    "A collaborative approach with the ability to build effective working relationships",
-    "The ability to identify efficiencies and drive improvements throughout the project lifecycle",
-    "Degree or HNC level qualification"
-   ],
-   "elig": [
-    "chartered"
-   ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "turner-and-townsend-744000167436909",
-   "title": "Associate Cost Manager (MEP Cost Management) - Health & Life Science",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Manager",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167436909",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "sk": "jrc9se8",
-   "deg": "B",
-   "rq": [
-    "Ability to successfully manage and prioritise more than one project at a time",
-    "Experience in delivering MEP elements of work for clients",
-    "Excellent people person and great communicator, both client facing and team based"
-   ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "turner-and-townsend-744000167436499",
-   "title": "Senior / Associate Cost Manager - Central & Local Government",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Manager",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167436499",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "sk": "7hcgpwcg",
-   "deg": "B:qs",
-   "rq": [
-    "Manage tendering and procurement activities, including pre-qualification, tender lists, tender documentation, tender analysis, and tender reporting",
-    "Degree-qualified in Quantity Surveying",
-    "MRICS qualified, or committed to working towards chartership",
-    "UK Cost Management experience within the Real Estate/Property sector, ideally residential",
-    "Ability to undertake and hold a suitable level of UK government security clearance for wider real estate projects"
-   ],
-   "elig": [
-    "chartered"
-   ],
-   "ben": [
-    "hybrid",
-    "training"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "turner-and-townsend-744000167424469",
-   "title": "Construction Manager - Government Projects",
+   "id": "turner-and-townsend-744000167525089",
+   "title": "Senior Project Manager- Moves Management Lead",
    "emp": "Turner & Townsend",
    "type": "PMC",
    "disc": "Project Management",
    "level": "Manager",
-   "city": "Fargo",
+   "city": "Dearborn",
    "country": "United States",
    "region": "North America",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167424469",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167525089",
    "posted": "2026-12-16",
    "checked": "2026-12-16",
-   "sk": "chw1wnuv4",
-   "yrs": 5,
-   "yrsMax": 7,
-   "deg": "B:construction",
+   "sk": "ch8eoiivk",
+   "yrs": 6,
+   "deg": "B:pm,business",
    "rq": [
-    "The ideal candidate will be a self-starter, have excellent communication skills, be able to take the initiative and drive activities with limited supervision",
-    "Ability to advise strategically during the project conception stage, including providing advice on the different approaches that can be adopted to achieve the client’s overall objectives",
-    "Ability to build working relationships with clients and cross-functional team members",
-    "5-7+ years of relevant construction experience",
-    "Excellent interpersonal and communication skills, with the ability to be highly effective in a client facing role"
+    "Bachelor’s degree in project management, facilities management, real estate, business or a related field preferred",
+    "Typically 6+ years of relevant corporate move management, workplace relocation or project management experience, including direct delivery of large, multi-phase or business-critical moves",
+    "Ability to collaborate effectively with construction project managers, design teams, IT, facilities, security, furniture providers and business leaders",
+    "Excellent written and verbal communication skills, including the ability to tailor messages to employees, clients and executives",
+    "Proficiency with Microsoft Office, particularly Excel, PowerPoint, Outlook and project scheduling/tracking tools"
    ],
    "ben": [
     "hybrid"
@@ -1311,8 +1101,224 @@
    "firstSeen": "2026-12-16"
   },
   {
-   "id": "turner-and-townsend-744000167423369",
-   "title": "Contract Coordinator- Infrastructure",
+   "id": "turner-and-townsend-744000167509649",
+   "title": "Senior Consultant Estimation",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Senior",
+   "city": "Montreal",
+   "country": "Canada",
+   "region": "North America",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167509649",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "cricyic5c",
+   "yrs": 10,
+   "deg": "B:civil,qs,construction",
+   "rq": [
+    "You are an experienced Senior Consultant in Cost Estimating with 10+ years of experience in infrastructure, real estate, or construction",
+    "You bring technical estimating expertise, leadership skills, and a proven ability to manage complex projects and deliver accurate, reliable cost estimates",
+    "Minimum of 10 years of experience in an Infra or real estate sector or related field such as construction, working as a senior level Cost Estimator",
+    "Bachelor’s degree in civil/Structural Engineering, Construction Management, Quantity Surveying, Building Science or in a related field",
+    "Professional Quantity Surveyor (PQS), MRICS, AAECQ, CIQS or AACE Cost Estimating certification is highly desirable"
+   ],
+   "elig": [
+    "chartered"
+   ],
+   "ben": [
+    "hybrid"
+   ],
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167504649",
+   "title": "Consultant, Planner",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Planning",
+   "level": "Mid",
+   "city": "Toronto",
+   "country": "Canada",
+   "region": "North America",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167504649",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "4xq7y9b6a6v",
+   "yrs": 2,
+   "yrsMax": 5,
+   "deg": "D:construction,pm,business",
+   "rq": [
+    "Proficiency in Microsoft Excel and Microsoft Office Suite",
+    "Knowledge of Primavera P6, Microsoft Project, or similar scheduling software",
+    "Experience of integrating supplier schedules",
+    "Bachelor's degree or diploma in Engineering, Construction Management, Project Management, Business, Supply Chain, or a related discipline",
+    "2 to 5 years of experience in project planning, scheduling, project controls"
+   ],
+   "sector": [
+    "energy"
+   ],
+   "ben": [
+    "hybrid"
+   ],
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167503224",
+   "title": "Procurement Manager",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Contracts",
+   "level": "Manager",
+   "city": "USA wide",
+   "country": "United States",
+   "region": "North America",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167503224",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "5w17wngn40",
+   "yrs": 8,
+   "deg": "B:construction,business",
+   "rq": [
+    "The successful candidate will bring deep expertise in procurement for construction and infrastructure programs, ideally within data centers, industrial, or high-tech environments",
+    "Bachelor’s degree in Supply Chain Management, Engineering, Construction Management, Business Administration, or related field",
+    "8+ years of experience in procurement, with a focus on construction, infrastructure, or data center projects",
+    "Solid understanding of contract forms (e.g., EPC, EPCM, FIDIC, or similar)",
+    "Strong knowledge of Chilean procurement practices, supplier market, and regulatory environment"
+   ],
+   "sector": [
+    "datacentre"
+   ],
+   "ben": [
+    "hybrid"
+   ],
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167501009",
+   "title": "Cost Manager / Quantity Surveyor – Financial Construction",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Manager",
+   "city": "USA wide",
+   "country": "United States",
+   "region": "North America",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167501009",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "conrprg8w",
+   "yrs": 3,
+   "yrsMax": 5,
+   "deg": "B:qs,construction",
+   "rq": [
+    "Bachelor’s degree in construction management, cost management, quantity surveying, engineering or field related to construction",
+    "Minimum 3-5 years of relevant experience working in a cost management role in the construction industry",
+    "RICS accredited or working towards it is valuable",
+    "Good knowledge of construction industry technical matters, such as different procurement routes, value management, and value engineering"
+   ],
+   "pay": [
+    110000,
+    135000,
+    "USD",
+    "year"
+   ],
+   "ben": [
+    "bonus",
+    "hybrid"
+   ],
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167489486",
+   "title": "Associate Director - Cost Manager / Quantity Surveyor",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Director",
+   "city": "New Albany",
+   "country": "United States",
+   "region": "North America",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167489486",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "crjcrzo5g",
+   "yrs": 8,
+   "deg": "B:qs,construction",
+   "rq": [
+    "Excellent communication skills and be comfortable operating in a client-facing environment",
+    "SOX control responsibilities may be part of this role and must be adhered to where applicable",
+    "Bachelor's degree in Construction Management, Quantity Surveying, Cost Management, Engineering, or a related field",
+    "Advanced degree preferred",
+    "Minimum 8 years of experience in cost management, quantity surveying, estimating, cost controls, or commercial management within the construction industry"
+   ],
+   "elig": [
+    "chartered"
+   ],
+   "sector": [
+    "datacentre"
+   ],
+   "ben": [
+    "hybrid",
+    "training"
+   ],
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167487947",
+   "title": "Consultant, Senior Estimator",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Senior",
+   "city": "Toronto",
+   "country": "Canada",
+   "region": "North America",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167487947",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "4xq1jxdzgnk",
+   "yrs": 7,
+   "deg": "D:electrical",
+   "rq": [
+    "You are an experienced Transmission Electrical Senior Estimator with a minimum of 7 years’ postgraduate experience looking for the next step or are currently undertaking a similar role…",
+    "Demonstrate extensive knowledge of transmission, including overhead and underground HV systems, towers/poles, stringing, sagging, tensioning, insulators, OPGW, fiber optics…",
+    "Possess sound knowledge of Protection, Control, Relay and SCADA systems",
+    "Understand mid- and low-voltage electrical components and have hands-on experience with industry standards and manuals such as NECA and RS Means",
+    "Utilize various estimating methodologies, including parametric and deterministic approaches, with experience in crew cost methods and creating assemblies"
+   ],
+   "sector": [
+    "energy"
+   ],
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167463689",
+   "title": "Contracts Coordinator - Infrastructure",
    "emp": "Turner & Townsend",
    "type": "PMC",
    "disc": "Contracts",
@@ -1320,7 +1326,7 @@
    "city": "Dublin",
    "country": "Ireland",
    "region": "Europe",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167423369",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167463689",
    "posted": "2026-12-16",
    "checked": "2026-12-16",
    "sk": "ch8djp8wg",
@@ -1347,6 +1353,842 @@
    "firstSeen": "2026-12-16"
   },
   {
+   "id": "turner-and-townsend-744000167454040",
+   "title": "Project Manager - Communications",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Sacramento",
+   "country": "United States",
+   "region": "North America",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167454040",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "fmctls1ky",
+   "deg": "B:electrical",
+   "rq": [
+    "Oversees FCC licensing, frequency coordination, spectrum allocation, interference analysis, and coverage validation",
+    "Program with delivery accountability for operational communications, a cleared licensing and approvals path for radio transmission and communications infrastructure…",
+    "Oversee FCC licensing and frequency coordination activities required for operational railway communications systems",
+    "Bachelor's degree in Electrical Engineering, Telecommunications Engineering, Systems Engineering, or a related field, or demonstrable on-the-job work experience…",
+    "Minimum of ten (10) years of project management experience on major transportation or infrastructure programs"
+   ],
+   "sector": [
+    "rail",
+    "energy"
+   ],
+   "ben": [
+    "hybrid"
+   ],
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167453447",
+   "title": "Project Manager - Overhead Contact System",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Sacramento",
+   "country": "United States",
+   "region": "North America",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167453447",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "jpvkfwuyosg",
+   "deg": "B:electrical",
+   "rq": [
+    "Jurisdiction on the approvals required for energization and railway operation, and leads outage planning, electrical safety, energization readiness, and integrated testing programs",
+    "Bachelor's degree in Electrical Engineering, Railway Engineering, Systems Engineering, or a related engineering discipline, or demonstrable on-the-job work experience…",
+    "Minimum of ten (10) years of project management experience on transportation, railway, utility, or infrastructure programs",
+    "Strong working knowledge of railway electrification systems, OCS interfaces, grounding and bonding, traction return systems, and railway operations",
+    "/ Certifications/ Licensures"
+   ],
+   "elig": [
+    "chartered"
+   ],
+   "sector": [
+    "rail",
+    "energy"
+   ],
+   "ben": [
+    "hybrid"
+   ],
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167454059",
+   "title": "Project Manager - Traction Power",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Sacramento",
+   "country": "United States",
+   "region": "North America",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167454059",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sector": [
+    "energy"
+   ],
+   "sk": "fmesmw3k2",
+   "yrs": 10,
+   "deg": "B:electrical",
+   "rq": [
+    "Coordinate the collection and organization of testing documentation, commissioning records, equipment certifications, and system acceptance deliverables",
+    "Bachelor's degree in Electrical Engineering, a related engineering discipline, or equivalent demonstrable professional experience",
+    "10+ years of experience supporting the delivery of traction power, electrical infrastructure, utility, medium voltage, or railway systems projects",
+    "10+ years of project management experience supporting major transportation, utility, energy, or infrastructure programs exceeding $250 million in value",
+    "Experience with project schedules, budgets, technical deliverables, risk tracking, and stakeholder coordination"
+   ],
+   "ben": [
+    "hybrid"
+   ],
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167453999",
+   "title": "Senior Project Manager (m/w/d) -Schwerpunkt TGA",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Düsseldorf",
+   "country": "Germany",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167453999",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "b33k9m7kzk",
+   "deg": "B",
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167452449",
+   "title": "Senior Construction Project Manager",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Jackson",
+   "country": "United States",
+   "region": "North America",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167452449",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "chg9x4jdc",
+   "yrs": 5,
+   "yrsMax": 7,
+   "deg": "B:civil,construction,pm",
+   "rq": [
+    "Production of formal project status reports and other reports as required",
+    "Bachelor’s degree in construction management, civil engineering, or applicable bachelor’s degree and or equivalent experience",
+    "Minimum 5-7 years of relevant project management experience",
+    "The ability to work effectively and collaboratively with the broader team",
+    "Proficiency in Excel, Word, PowerPoint, Outlook, Procore, and construction project management tools"
+   ],
+   "ben": [
+    "hybrid"
+   ],
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167448329",
+   "title": "Risk Engineer",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Risk",
+   "level": "Mid",
+   "city": "Eunice",
+   "country": "United States",
+   "region": "North America",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167448329",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "ch0iii48w",
+   "deg": "B:qs,construction",
+   "skChecked": "2026-12-16",
+   "ben": [
+    "hybrid"
+   ],
+   "rq": [
+    "**Ability to work onsite in Eunice, New Mexico daily",
+    "Bachelor’s degree in construction management, cost management, quantity surveying, engineering or field related to construction",
+    "Demonstrated experience within a Program Management or Program Controls environment",
+    "Deep knowledge and experience with risk identification, facilitation and techniques",
+    "Proficient in process mapping, root causes analysis, problem solving, and value-stream mapping"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167442929",
+   "title": "Cost Manager - Real Estate",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Manager",
+   "city": "Cambridge",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167442929",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "7gcy5vcw",
+   "deg": "B:qs",
+   "skChecked": "2026-12-16",
+   "elig": [
+    "chartered"
+   ],
+   "ben": [
+    "hybrid"
+   ],
+   "rq": [
+    "Our projects range from complex small-scale initiatives to large new builds, each presenting unique challenges and requiring sector expertise",
+    "Manage tendering, pre-qualification, tender list, preliminaries, analysis, and reports",
+    "Degree qualified in Quantity Surveying",
+    "MRICS qualified or working towards",
+    "UK Cost Management experience within the Real Estate/Property sector"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167442779",
+   "title": "Cost Manager - Real Estate",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Manager",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167442779",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "7gcy5vcw",
+   "deg": "B:qs",
+   "skChecked": "2026-12-16",
+   "elig": [
+    "chartered"
+   ],
+   "ben": [
+    "hybrid"
+   ],
+   "rq": [
+    "Our projects range from complex small-scale initiatives to large new builds, each presenting unique challenges and requiring sector expertise",
+    "Manage tendering, pre-qualification, tender list, preliminaries, analysis, and reports",
+    "Degree qualified in Quantity Surveying",
+    "MRICS qualified or working towards",
+    "UK Cost Management experience within the Real Estate/Property sector"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167442599",
+   "title": "Cost Manager - Hi-Tech & Manufacturing",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Manager",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167442599",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sector": [
+    "industrial"
+   ],
+   "sk": "7hcr0q9s",
+   "deg": "B",
+   "skChecked": "2026-12-16",
+   "elig": [
+    "chartered"
+   ],
+   "ben": [
+    "hybrid"
+   ],
+   "rq": [
+    "Our clients value our proactive approach, depth of expertise, integrity and the quality we deliver",
+    "Ideally Degree qualified in one of the following fields: construction, cost management or Quantity surveying",
+    "MRICS Qualification preferred and/or relevant experience",
+    "Good knowledge of construction industry technical matters, such as different procurement routes, value management and value engineering",
+    "Experience of working in Education sector projects would be advantageous"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167442449",
+   "title": "Senior Cost Manager - Hi-Tech & Manufacturing",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Manager",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167442449",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sector": [
+    "industrial"
+   ],
+   "sk": "7hcgpwcg",
+   "deg": "B:qs",
+   "skChecked": "2026-12-16",
+   "elig": [
+    "chartered"
+   ],
+   "ben": [
+    "hybrid",
+    "training"
+   ],
+   "rq": [
+    "Our clients value our proactive approach, depth of expertise, integrity and the quality we deliver",
+    "Degree-qualified in Quantity Surveying",
+    "MRICS qualified, or committed to working towards chartership",
+    "UK Cost Management experience within the Real Estate/Property sector, ideally residential",
+    "Ability to undertake and hold a suitable level of UK government security clearance for wider real estate projects"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167441274",
+   "title": "Cost Manager - Commercial Occupier - Fit Out",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Manager",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167441274",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "4xds0smplow",
+   "deg": "D",
+   "skChecked": "2026-12-16",
+   "sector": [
+    "aviation"
+   ],
+   "ben": [
+    "hybrid"
+   ],
+   "rq": [
+    "Our clients value our proactive approach, depth of expertise, integrity and the quality we deliver",
+    "Experience in delivering high quality cost management / quantity surveying services on Cat A and Cat B fit out projects for corporate clients",
+    "Advanced utilization and application of Microsoft excel for the creation of cost models",
+    "Ability to successfully manage and prioritise more than one project at a time",
+    "Working towards a professional qualification (RICS or similar)"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167442309",
+   "title": "Senior Cost Manager - Commercial Occupier - Fit Out",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Manager",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167442309",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "13f1k2zt5x5g",
+   "deg": "B:qs",
+   "skChecked": "2026-12-16",
+   "elig": [
+    "chartered"
+   ],
+   "ben": [
+    "hybrid",
+    "training"
+   ],
+   "rq": [
+    "Our clients value our proactive approach, depth of expertise, integrity and the quality we deliver",
+    "Advanced proficiency in Microsoft Excel, including the development of complex cost models and financial analysis tools",
+    "Ability to successfully manage multiple commissions, stakeholders, and competing priorities within a fast-paced environment",
+    "Chartered status (MRICS) or working towards chartership is preferred",
+    "Degree-qualified (Quantity Surveying, Commercial Management, or a related discipline) or equivalent experience"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167441490",
+   "title": "Cost Manager - Retail",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Manager",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167441490",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "71lm2o00",
+   "deg": "B:qs",
+   "skChecked": "2026-12-16",
+   "elig": [
+    "chartered"
+   ],
+   "ben": [
+    "hybrid",
+    "training"
+   ],
+   "rq": [
+    "Our clients value our proactive approach, depth of expertise, integrity and the quality we deliver",
+    "Degree qualified and professionally accredited in Quantity Surveying, Cost Management, Construction, Engineering, Surveying, Architecture, or a related discipline",
+    "MRICS or equivalent professional qualification preferred"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167437736",
+   "title": "Cost Manager / Senior Cost Manager (MEP) - Real Estate",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Manager",
+   "city": "Cambridge",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167437736",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "4xdrpxolpmo",
+   "deg": "D:qs,business",
+   "skChecked": "2026-12-16",
+   "ben": [
+    "hybrid",
+    "training"
+   ],
+   "rq": [
+    "Professionally qualified (RICS or equivalent), or actively working towards chartership",
+    "Degree or HNC qualification in Quantity Surveying, Construction Economics, Engineering, or a related discipline",
+    "Ability to review payment applications and provide valuation recommendations",
+    "Ability to proactively engage with clients, contractors and project teams to achieve successful project outcomes"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167437746",
+   "title": "Cost Manager / Senior Cost Manager (MEP) - Real Estate",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Manager",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167437746",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "4xdrpxolpmo",
+   "deg": "D:qs,business",
+   "skChecked": "2026-12-16",
+   "ben": [
+    "hybrid",
+    "training"
+   ],
+   "rq": [
+    "Professionally qualified (RICS or equivalent), or actively working towards chartership",
+    "Degree or HNC qualification in Quantity Surveying, Construction Economics, Engineering, or a related discipline",
+    "Ability to review payment applications and provide valuation recommendations",
+    "Ability to proactively engage with clients, contractors and project teams to achieve successful project outcomes"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167438529",
+   "title": "Associate Director (Cost Manager) - Real Estate Fit Out",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Director",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167438529",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "7hcgpwcg",
+   "yrs": 8,
+   "deg": "B:qs",
+   "skChecked": "2026-12-16",
+   "elig": [
+    "chartered"
+   ],
+   "ben": [
+    "hybrid"
+   ],
+   "rq": [
+    "Set a clear strategy and ambition for the team, leading inclusively to leverage the variety of perspectives, insights, and knowledge of our people",
+    "Manage tendering, pre-qualification, tender list, preliminaries, analysis, and reports",
+    "8+ years’ experience in cost management",
+    "Degree qualified in Quantity Surveying",
+    "UK Cost Management experience within the Real Estate/Property sector"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167438229",
+   "title": "Cost Manager / Senior Cost Manager - Life Sciences",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Manager",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167438229",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "7hdunv9c",
+   "deg": "B",
+   "skChecked": "2026-12-16",
+   "elig": [
+    "chartered"
+   ],
+   "ben": [
+    "hybrid"
+   ],
+   "rq": [
+    "Ideally Degree qualified in one of the following fields: construction, cost management or Quantity surveying",
+    "MRICS Qualification preferred and/or relevant experience",
+    "Good knowledge of construction industry technical matters, such as different procurement routes, value management and value engineering",
+    "Experience of working in Education sector projects would be advantageous"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167437075",
+   "title": "Senior Cost Manager - Data Centre (CSA)",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Manager",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167437075",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sector": [
+    "datacentre"
+   ],
+   "sk": "7hcqphq8",
+   "deg": "B:qs",
+   "skChecked": "2026-12-16",
+   "elig": [
+    "chartered"
+   ],
+   "ben": [
+    "hybrid"
+   ],
+   "rq": [
+    "Degree qualified in Quantity Surveying",
+    "MRICS qualified or working towards",
+    "UK Cost Management experience within the Real Estate/Property sector",
+    "Excellent communication skills and client facing"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167436900",
+   "title": "Senior MEP Cost Manager - Data Centre",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Manager",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167436900",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sector": [
+    "datacentre"
+   ],
+   "sk": "cojsheb5s",
+   "deg": "B:qs",
+   "skChecked": "2026-12-16",
+   "ben": [
+    "hybrid"
+   ],
+   "rq": [
+    "Bachelor's degree in Quantity Surveying, Engineering, or a related field",
+    "Professional certification from a recognised body such as RICS",
+    "Advanced knowledge of MEP systems and data centre infrastructure",
+    "Proficiency in cost estimation software (e.g., CostX,)",
+    "Excellent communication and negotiation skills"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167435725",
+   "title": "Project Director (Cost Management) - Data Centre (CSA)",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Director",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167435725",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sector": [
+    "datacentre"
+   ],
+   "sk": "71lkiha8",
+   "yrs": 12,
+   "deg": "B:qs",
+   "skChecked": "2026-12-16",
+   "elig": [
+    "chartered"
+   ],
+   "ben": [
+    "hybrid"
+   ],
+   "rq": [
+    "Champion value optimisation and commercial excellence, ensuring outstanding client outcomes",
+    "12+ years’ experience in cost management",
+    "Degree qualified in Quantity Surveying",
+    "UK Cost Management experience within the Real Estate/Property sector",
+    "Excellent communication skills and client-facing abilities"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167437169",
+   "title": "Senior MEP Cost Manager - Health & Life Sciences",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Manager",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167437169",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "jrc9se8",
+   "deg": "B",
+   "skChecked": "2026-12-16",
+   "ben": [
+    "hybrid"
+   ],
+   "rq": [
+    "Ability to successfully manage and prioritise more than one project at a time",
+    "Experience in delivering MEP elements of work for clients",
+    "Excellent people person and great communicator, both client facing and team based"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167435765",
+   "title": "Cost Manager - Central & Local Government",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Manager",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167435765",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "4xds1t9ro5c",
+   "deg": "D",
+   "skChecked": "2026-12-16",
+   "elig": [
+    "chartered"
+   ],
+   "ben": [
+    "hybrid"
+   ],
+   "rq": [
+    "Experience in Cost Management, Contract Management (JCT and NEC), Procurement, and Risk Management",
+    "Knowledge of cost planning, estimating, valuation, reporting, and change control processes",
+    "A collaborative approach with the ability to build effective working relationships",
+    "The ability to identify efficiencies and drive improvements throughout the project lifecycle",
+    "Degree or HNC level qualification"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167436909",
+   "title": "Associate Cost Manager (MEP Cost Management) - Health & Life Science",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Manager",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167436909",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "jrc9se8",
+   "deg": "B",
+   "skChecked": "2026-12-16",
+   "ben": [
+    "hybrid"
+   ],
+   "rq": [
+    "Ability to successfully manage and prioritise more than one project at a time",
+    "Experience in delivering MEP elements of work for clients",
+    "Excellent people person and great communicator, both client facing and team based"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167436499",
+   "title": "Senior / Associate Cost Manager - Central & Local Government",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Manager",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167436499",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "7hcgpwcg",
+   "deg": "B:qs",
+   "skChecked": "2026-12-16",
+   "elig": [
+    "chartered"
+   ],
+   "ben": [
+    "hybrid",
+    "training"
+   ],
+   "rq": [
+    "Manage tendering and procurement activities, including pre-qualification, tender lists, tender documentation, tender analysis, and tender reporting",
+    "Degree-qualified in Quantity Surveying",
+    "MRICS qualified, or committed to working towards chartership",
+    "UK Cost Management experience within the Real Estate/Property sector, ideally residential",
+    "Ability to undertake and hold a suitable level of UK government security clearance for wider real estate projects"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "turner-and-townsend-744000167424469",
+   "title": "Construction Manager - Government Projects",
+   "emp": "Turner & Townsend",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Fargo",
+   "country": "United States",
+   "region": "North America",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167424469",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "chw1wnuv4",
+   "yrs": 5,
+   "yrsMax": 7,
+   "deg": "B:construction",
+   "skChecked": "2026-12-16",
+   "ben": [
+    "hybrid"
+   ],
+   "rq": [
+    "The ideal candidate will be a self-starter, have excellent communication skills, be able to take the initiative and drive activities with limited supervision",
+    "Ability to advise strategically during the project conception stage, including providing advice on the different approaches that can be adopted to achieve the client’s overall objectives",
+    "Ability to build working relationships with clients and cross-functional team members",
+    "5-7+ years of relevant construction experience",
+    "Excellent interpersonal and communication skills, with the ability to be highly effective in a client facing role"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
    "id": "turner-and-townsend-744000167365846",
    "title": "Project Director - Data Center",
    "emp": "Turner & Townsend",
@@ -1365,6 +2207,10 @@
    "sk": "1dvyw9dzwg",
    "yrs": 20,
    "deg": "B",
+   "skChecked": "2026-12-16",
+   "ben": [
+    "hybrid"
+   ],
    "rq": [
     "Technical Guidance : Provides expertise on lifting, rigging, equipment (cranes), and connection details (bolting, grouting), troubleshooting technical challenges",
     "Technical Expertise: Deep understanding of pre-cast elements, connection systems, erection sequences, and structural requirements",
@@ -1372,12 +2218,8 @@
     "Logistics: Excellent coordination of material delivery and site movement",
     "20+ years of overall experience with focus on Pre-cast concrete construction"
    ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -1396,6 +2238,13 @@
    "checked": "2026-12-16",
    "sk": "crjki4460",
    "deg": "B:qs,construction,business",
+   "skChecked": "2026-12-16",
+   "elig": [
+    "chartered"
+   ],
+   "ben": [
+    "hybrid"
+   ],
    "rq": [
     "Degree in Quantity Surveying, Finance, Accounting, Construction Management, Engineering, Project Management, or a related discipline",
     "10-15 years of relevant experience in Project Controls, Cost Management, Commercial Finance, Capital Projects Finance, or Financial Planning & Analysis (FP&A)",
@@ -1403,15 +2252,8 @@
     "Professional qualifications such as CIMA, ACCA, CPA, MRICS, AACE CCP, or equivalent are advantageous",
     "Experience within financial services, corporate real estate, infrastructure, or large-scale capital projects will be highly regarded"
    ],
-   "elig": [
-    "chartered"
-   ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -1435,6 +2277,10 @@
    "yrs": 5,
    "yrsMax": 7,
    "deg": "B:qs,construction,business",
+   "skChecked": "2026-12-16",
+   "ben": [
+    "hybrid"
+   ],
    "rq": [
     "Display excellence in leadership and service delivery on commissions is in line with the conditions of appointment",
     "Bachelor’s degree in construction management, cost management, quantity surveying, engineering or field related to construction",
@@ -1442,12 +2288,8 @@
     "RICS accredited or working towards it is preferred",
     "Good knowledge of construction industry technical matters, such as different procurement routes, value management, and value engineering"
    ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -1471,6 +2313,10 @@
    "yrs": 5,
    "yrsMax": 7,
    "deg": "B:qs,construction,business",
+   "skChecked": "2026-12-16",
+   "ben": [
+    "hybrid"
+   ],
    "rq": [
     "Display excellence in leadership and service delivery on commissions is in line with the conditions of appointment",
     "Bachelor’s degree in construction management, cost management, quantity surveying, engineering or field related to construction",
@@ -1478,12 +2324,8 @@
     "RICS accredited or working towards it is preferred",
     "Good knowledge of construction industry technical matters, such as different procurement routes, value management, and value engineering"
    ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -1507,13 +2349,7 @@
    "yrs": 3,
    "yrsMax": 5,
    "deg": "B:qs,construction",
-   "rq": [
-    "The ideal candidate will bring estimating and quantity surveying expertise, excellent stakeholder management skills, and experience supporting complex commercial, corporate workplace…",
-    "Bachelor’s degree in construction management, cost management, quantity surveying, engineering or field related to construction",
-    "Minimum 3-5 years of relevant experience working in a cost management role in the construction industry",
-    "RICS accredited or working towards it is valuable",
-    "Good knowledge of construction industry technical matters, such as different procurement routes, value management, and value engineering"
-   ],
+   "skChecked": "2026-12-16",
    "pay": [
     120000,
     150000,
@@ -1524,9 +2360,15 @@
     "bonus",
     "hybrid"
    ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
+   "rq": [
+    "The ideal candidate will bring estimating and quantity surveying expertise, excellent stakeholder management skills, and experience supporting complex commercial, corporate workplace…",
+    "Bachelor’s degree in construction management, cost management, quantity surveying, engineering or field related to construction",
+    "Minimum 3-5 years of relevant experience working in a cost management role in the construction industry",
+    "RICS accredited or working towards it is valuable",
+    "Good knowledge of construction industry technical matters, such as different procurement routes, value management, and value engineering"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -1546,13 +2388,7 @@
    "sk": "cooq1v7cw",
    "yrs": 7,
    "deg": "B:qs,construction,business",
-   "rq": [
-    "Display excellence in leadership and service delivery on commissions in line with the conditions of appointment",
-    "Bachelor's degree in Construction Management, Quantity Surveying, Engineering, Cost Management, or a related field",
-    "7+ years of experience in construction cost management, quantity surveying, cost controls, or project controls",
-    "RICS accreditation is a plus",
-    "Strong knowledge of procurement, cost management, value engineering, and construction industry best practices"
-   ],
+   "skChecked": "2026-12-16",
    "pay": [
     140000,
     160000,
@@ -1563,9 +2399,15 @@
     "bonus",
     "hybrid"
    ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
+   "rq": [
+    "Display excellence in leadership and service delivery on commissions in line with the conditions of appointment",
+    "Bachelor's degree in Construction Management, Quantity Surveying, Engineering, Cost Management, or a related field",
+    "7+ years of experience in construction cost management, quantity surveying, cost controls, or project controls",
+    "RICS accreditation is a plus",
+    "Strong knowledge of procurement, cost management, value engineering, and construction industry best practices"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -1585,6 +2427,11 @@
    "sk": "cooq1v7cw",
    "yrs": 7,
    "deg": "B:qs,construction,business",
+   "skChecked": "2026-12-16",
+   "ben": [
+    "bonus",
+    "hybrid"
+   ],
    "rq": [
     "Display excellence in leadership and service delivery on commissions in line with the conditions of appointment",
     "Bachelor's degree in Construction Management, Quantity Surveying, Engineering, Cost Management, or a related field",
@@ -1592,13 +2439,8 @@
     "RICS accreditation is a plus",
     "Strong knowledge of procurement, cost management, value engineering, and construction industry best practices"
    ],
-   "ben": [
-    "bonus",
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -1618,13 +2460,7 @@
    "sk": "cooq1v7cw",
    "yrs": 7,
    "deg": "B:qs,construction,business",
-   "rq": [
-    "Display excellence in leadership and service delivery on commissions in line with the conditions of appointment",
-    "Bachelor's degree in Construction Management, Quantity Surveying, Engineering, Cost Management, or a related field",
-    "7+ years of experience in construction cost management, quantity surveying, cost controls, or project controls",
-    "RICS accreditation is a plus",
-    "Strong knowledge of procurement, cost management, value engineering, and construction industry best practices"
-   ],
+   "skChecked": "2026-12-16",
    "pay": [
     140000,
     160000,
@@ -1635,9 +2471,15 @@
     "bonus",
     "hybrid"
    ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
+   "rq": [
+    "Display excellence in leadership and service delivery on commissions in line with the conditions of appointment",
+    "Bachelor's degree in Construction Management, Quantity Surveying, Engineering, Cost Management, or a related field",
+    "7+ years of experience in construction cost management, quantity surveying, cost controls, or project controls",
+    "RICS accreditation is a plus",
+    "Strong knowledge of procurement, cost management, value engineering, and construction industry best practices"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -1657,13 +2499,7 @@
    "sk": "cooq1v7cw",
    "yrs": 7,
    "deg": "B:qs,construction,business",
-   "rq": [
-    "Display excellence in leadership and service delivery on commissions in line with the conditions of appointment",
-    "Bachelor's degree in Construction Management, Quantity Surveying, Engineering, Cost Management, or a related field",
-    "7+ years of experience in construction cost management, quantity surveying, cost controls, or project controls",
-    "RICS accreditation is a plus",
-    "Strong knowledge of procurement, cost management, value engineering, and construction industry best practices"
-   ],
+   "skChecked": "2026-12-16",
    "pay": [
     140000,
     160000,
@@ -1674,9 +2510,15 @@
     "bonus",
     "hybrid"
    ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
+   "rq": [
+    "Display excellence in leadership and service delivery on commissions in line with the conditions of appointment",
+    "Bachelor's degree in Construction Management, Quantity Surveying, Engineering, Cost Management, or a related field",
+    "7+ years of experience in construction cost management, quantity surveying, cost controls, or project controls",
+    "RICS accreditation is a plus",
+    "Strong knowledge of procurement, cost management, value engineering, and construction industry best practices"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -1696,6 +2538,10 @@
    "sk": "co11n9lhc",
    "yrs": 8,
    "deg": "B:qs,construction,business",
+   "skChecked": "2026-12-16",
+   "ben": [
+    "hybrid"
+   ],
    "rq": [
     "The successful candidate will play a pivotal leadership role in overseeing commercial performance, driving strategic cost management initiatives…",
     "The ideal candidate is a proactive leader with a proven ability to build and develop high-performing teams, manage multiple priorities…",
@@ -1703,12 +2549,8 @@
     "Undertake internal BMS audits, and coordinate and represent the office for external audits undertaken by the external certification authority",
     "Bachelor’s degree in construction management, cost management, quantity surveying, engineering or field related to construction"
    ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -1728,13 +2570,7 @@
    "sk": "crzdwjv2o",
    "yrs": 3,
    "deg": "B:qs,construction,business",
-   "rq": [
-    "A minimum of 3 years' experience in cost engineering, quantity surveying, project controls, or cost management on large-scale construction projects",
-    "Bachelor's degree in Engineering, Construction Management, Quantity Surveying, Finance, Economics, or a related discipline",
-    "Working knowledge of cost reporting, forecasting, budgeting, change management, and commercial governance processes",
-    "Advanced proficiency in Microsoft Excel and experience with cost management, project controls, ERP, or reporting platforms",
-    "Ability to review, analyze, and communicate complex cost information clearly and effectively to a variety of stakeholders"
-   ],
+   "skChecked": "2026-12-16",
    "elig": [
     "chartered"
    ],
@@ -1747,6 +2583,45 @@
    "ben": [
     "bonus",
     "hybrid"
+   ],
+   "rq": [
+    "A minimum of 3 years' experience in cost engineering, quantity surveying, project controls, or cost management on large-scale construction projects",
+    "Bachelor's degree in Engineering, Construction Management, Quantity Surveying, Finance, Economics, or a related discipline",
+    "Working knowledge of cost reporting, forecasting, budgeting, change management, and commercial governance processes",
+    "Advanced proficiency in Microsoft Excel and experience with cost management, project controls, ERP, or reporting platforms",
+    "Ability to review, analyze, and communicate complex cost information clearly and effectively to a variety of stakeholders"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "keo-international-15674",
+   "title": "Quantity Surveyor",
+   "emp": "KEO International",
+   "type": "PMC",
+   "disc": "Cost & Commercial",
+   "level": "Mid",
+   "city": "Doha",
+   "country": "Qatar",
+   "region": "GCC",
+   "url": "https://careers.keo.com/jobs/15674",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "1qcxe3ho8w",
+   "yrs": 10,
+   "deg": "B:qs",
+   "rq": [
+    "Analysing project variations, preparing commercial reports, and recommending budget adjustments where required",
+    "A Bachelor’s degree in Quantity Surveying or a related discipline is mandatory",
+    "Online degree will not considered as per client requirments",
+    "Strong knowledge of construction contracts, commercial management, cost control, variations, claims, and interim payment assessments",
+    "Proficiency in measurement of works from drawings and site records, including electronic measurement systems"
+   ],
+   "ben": [
+    "hybrid",
+    "training"
    ],
    "skChecked": "2026-12-16",
    "fxChecked": "2026-12-16",
@@ -1770,269 +2645,37 @@
    "sk": "1qcymw0yrn",
    "yrs": 20,
    "deg": "B:engineering",
-   "rq": [
-    "A Bachelor’s degree in Engineering or a related discipline",
-    "A minimum of 20 years of overall professional experience, including at least 10 years in a similar planning engineering role on road and infrastructure projects",
-    "Strong knowledge of project planning, scheduling, monitoring, progress measurement, and project controls",
-    "Proficiency in Primavera P6, Microsoft Project, and Microsoft Office applications",
-    "Experience in reviewing contractor programmes, assessing delays, developing recovery schedules, and monitoring project performance"
-   ],
+   "skChecked": "2026-12-16",
    "ben": [
     "hybrid",
     "training"
    ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
+   "rq": [
+    "A Bachelor’s degree in Engineering or a related discipline",
+    "Strong knowledge of project planning, scheduling, monitoring, progress measurement, and project controls",
+    "Proficiency in Primavera P6, Microsoft Project, and Microsoft Office applications",
+    "Experience in reviewing contractor programmes, assessing delays, developing recovery schedules, and monitoring project performance"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
   {
-   "id": "larsen-and-toubro-lnt_pe_1960714",
-   "title": "Planning Engineer",
+   "id": "larsen-and-toubro-lnt_-d-k_1960564",
+   "title": "Manager- Design & Estimation, Khalapur",
    "emp": "Larsen & Toubro",
    "type": "Contractor",
-   "disc": "Planning",
-   "level": "Mid",
-   "city": "AMN Tower",
+   "disc": "Cost & Commercial",
+   "level": "Manager",
+   "city": "Mumbai",
    "country": "India",
    "region": "Asia Pacific",
-   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960714",
+   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_-D-K_1960564",
    "posted": "2026-12-16",
    "checked": "2026-12-16",
-   "yrs": 5,
-   "yrsMax": 15,
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "larsen-and-toubro-lnt_pe_1960713",
-   "title": "Planning Engineer",
-   "emp": "Larsen & Toubro",
-   "type": "Contractor",
-   "disc": "Planning",
-   "level": "Mid",
-   "city": "AMN Tower",
-   "country": "India",
-   "region": "Asia Pacific",
-   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960713",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "yrs": 5,
-   "yrsMax": 15,
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "larsen-and-toubro-lnt_pe_1960712",
-   "title": "Planning Engineer",
-   "emp": "Larsen & Toubro",
-   "type": "Contractor",
-   "disc": "Planning",
-   "level": "Mid",
-   "city": "AMN Tower",
-   "country": "India",
-   "region": "Asia Pacific",
-   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960712",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "yrs": 5,
-   "yrsMax": 15,
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "larsen-and-toubro-lnt_pe_1960680",
-   "title": "Planning Engineer",
-   "emp": "Larsen & Toubro",
-   "type": "Contractor",
-   "disc": "Planning",
-   "level": "Mid",
-   "city": "AMN Tower",
-   "country": "India",
-   "region": "Asia Pacific",
-   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960680",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "yrs": 5,
-   "yrsMax": 15,
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "larsen-and-toubro-lnt_pe_1960679",
-   "title": "Planning Engineer",
-   "emp": "Larsen & Toubro",
-   "type": "Contractor",
-   "disc": "Planning",
-   "level": "Mid",
-   "city": "AMN Tower",
-   "country": "India",
-   "region": "Asia Pacific",
-   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960679",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "yrs": 5,
-   "yrsMax": 15,
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "larsen-and-toubro-lnt_pe_1960673",
-   "title": "Planning Engineer",
-   "emp": "Larsen & Toubro",
-   "type": "Contractor",
-   "disc": "Planning",
-   "level": "Mid",
-   "city": "AMN Tower",
-   "country": "India",
-   "region": "Asia Pacific",
-   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960673",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "yrs": 5,
-   "yrsMax": 15,
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "larsen-and-toubro-lnt_pe_1960672",
-   "title": "Planning Engineer",
-   "emp": "Larsen & Toubro",
-   "type": "Contractor",
-   "disc": "Planning",
-   "level": "Mid",
-   "city": "AMN Tower",
-   "country": "India",
-   "region": "Asia Pacific",
-   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960672",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "yrs": 5,
-   "yrsMax": 15,
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "larsen-and-toubro-lnt_pe_1960643",
-   "title": "Planning Engineer",
-   "emp": "Larsen & Toubro",
-   "type": "Contractor",
-   "disc": "Planning",
-   "level": "Mid",
-   "city": "AMN Tower",
-   "country": "India",
-   "region": "Asia Pacific",
-   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960643",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "yrs": 5,
-   "yrsMax": 15,
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "larsen-and-toubro-lnt_pe_1960642",
-   "title": "Planning Engineer",
-   "emp": "Larsen & Toubro",
-   "type": "Contractor",
-   "disc": "Planning",
-   "level": "Mid",
-   "city": "AMN Tower",
-   "country": "India",
-   "region": "Asia Pacific",
-   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960642",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "yrs": 5,
-   "yrsMax": 15,
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "larsen-and-toubro-lnt_pe_1960641",
-   "title": "Planning Engineer",
-   "emp": "Larsen & Toubro",
-   "type": "Contractor",
-   "disc": "Planning",
-   "level": "Mid",
-   "city": "AMN Tower",
-   "country": "India",
-   "region": "Asia Pacific",
-   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960641",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "yrs": 5,
-   "yrsMax": 15,
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "larsen-and-toubro-lnt_pe_1960640",
-   "title": "Planning Engineer",
-   "emp": "Larsen & Toubro",
-   "type": "Contractor",
-   "disc": "Planning",
-   "level": "Mid",
-   "city": "AMN Tower",
-   "country": "India",
-   "region": "Asia Pacific",
-   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960640",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "yrs": 5,
-   "yrsMax": 15,
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
-   "fx": 1,
-   "fxV": 4,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "larsen-and-toubro-lnt_pe_1960639",
-   "title": "Planning Engineer",
-   "emp": "Larsen & Toubro",
-   "type": "Contractor",
-   "disc": "Planning",
-   "level": "Mid",
-   "city": "AMN Tower",
-   "country": "India",
-   "region": "Asia Pacific",
-   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960639",
-   "posted": "2026-12-16",
-   "checked": "2026-12-16",
-   "yrs": 5,
-   "yrsMax": 15,
+   "yrs": 7,
+   "yrsMax": 11,
    "skChecked": "2026-12-16",
    "fxChecked": "2026-12-16",
    "fx": 1,
@@ -2055,8 +2698,8 @@
    "yrs": 6,
    "yrsMax": 10,
    "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -2075,6 +2718,374 @@
    "checked": "2026-12-16",
    "yrs": 4,
    "yrsMax": 8,
+   "skChecked": "2026-12-16",
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "larsen-and-toubro-lnt_pe_1960639",
+   "title": "Planning Engineer",
+   "emp": "Larsen & Toubro",
+   "type": "Contractor",
+   "disc": "Planning",
+   "level": "Mid",
+   "city": "AMN Tower",
+   "country": "India",
+   "region": "Asia Pacific",
+   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960639",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "yrs": 5,
+   "yrsMax": 15,
+   "skChecked": "2026-12-16",
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "larsen-and-toubro-lnt_pe_1960640",
+   "title": "Planning Engineer",
+   "emp": "Larsen & Toubro",
+   "type": "Contractor",
+   "disc": "Planning",
+   "level": "Mid",
+   "city": "AMN Tower",
+   "country": "India",
+   "region": "Asia Pacific",
+   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960640",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "yrs": 5,
+   "yrsMax": 15,
+   "skChecked": "2026-12-16",
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "larsen-and-toubro-lnt_pe_1960641",
+   "title": "Planning Engineer",
+   "emp": "Larsen & Toubro",
+   "type": "Contractor",
+   "disc": "Planning",
+   "level": "Mid",
+   "city": "AMN Tower",
+   "country": "India",
+   "region": "Asia Pacific",
+   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960641",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "yrs": 5,
+   "yrsMax": 15,
+   "skChecked": "2026-12-16",
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "larsen-and-toubro-lnt_pe_1960642",
+   "title": "Planning Engineer",
+   "emp": "Larsen & Toubro",
+   "type": "Contractor",
+   "disc": "Planning",
+   "level": "Mid",
+   "city": "AMN Tower",
+   "country": "India",
+   "region": "Asia Pacific",
+   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960642",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "yrs": 5,
+   "yrsMax": 15,
+   "skChecked": "2026-12-16",
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "larsen-and-toubro-lnt_pe_1960643",
+   "title": "Planning Engineer",
+   "emp": "Larsen & Toubro",
+   "type": "Contractor",
+   "disc": "Planning",
+   "level": "Mid",
+   "city": "AMN Tower",
+   "country": "India",
+   "region": "Asia Pacific",
+   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960643",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "yrs": 5,
+   "yrsMax": 15,
+   "skChecked": "2026-12-16",
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "larsen-and-toubro-lnt_ecm_1946371",
+   "title": "Electrical Construction Manager",
+   "emp": "Larsen & Toubro",
+   "type": "Contractor",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "",
+   "country": "Saudi Arabia",
+   "region": "GCC",
+   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_ECM_1946371",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "yrs": 10,
+   "yrsMax": 14,
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "larsen-and-toubro-lnt_pe_1960672",
+   "title": "Planning Engineer",
+   "emp": "Larsen & Toubro",
+   "type": "Contractor",
+   "disc": "Planning",
+   "level": "Mid",
+   "city": "AMN Tower",
+   "country": "India",
+   "region": "Asia Pacific",
+   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960672",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "yrs": 5,
+   "yrsMax": 15,
+   "skChecked": "2026-12-16",
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "larsen-and-toubro-lnt_pe_1960673",
+   "title": "Planning Engineer",
+   "emp": "Larsen & Toubro",
+   "type": "Contractor",
+   "disc": "Planning",
+   "level": "Mid",
+   "city": "AMN Tower",
+   "country": "India",
+   "region": "Asia Pacific",
+   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960673",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "yrs": 5,
+   "yrsMax": 15,
+   "skChecked": "2026-12-16",
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "larsen-and-toubro-lnt_pe_1960679",
+   "title": "Planning Engineer",
+   "emp": "Larsen & Toubro",
+   "type": "Contractor",
+   "disc": "Planning",
+   "level": "Mid",
+   "city": "AMN Tower",
+   "country": "India",
+   "region": "Asia Pacific",
+   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960679",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "yrs": 5,
+   "yrsMax": 15,
+   "skChecked": "2026-12-16",
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "larsen-and-toubro-lnt_pe_1960680",
+   "title": "Planning Engineer",
+   "emp": "Larsen & Toubro",
+   "type": "Contractor",
+   "disc": "Planning",
+   "level": "Mid",
+   "city": "AMN Tower",
+   "country": "India",
+   "region": "Asia Pacific",
+   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960680",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "yrs": 5,
+   "yrsMax": 15,
+   "skChecked": "2026-12-16",
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "larsen-and-toubro-lnt_pe_1960712",
+   "title": "Planning Engineer",
+   "emp": "Larsen & Toubro",
+   "type": "Contractor",
+   "disc": "Planning",
+   "level": "Mid",
+   "city": "AMN Tower",
+   "country": "India",
+   "region": "Asia Pacific",
+   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960712",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "yrs": 5,
+   "yrsMax": 15,
+   "skChecked": "2026-12-16",
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "larsen-and-toubro-lnt_pe_1960713",
+   "title": "Planning Engineer",
+   "emp": "Larsen & Toubro",
+   "type": "Contractor",
+   "disc": "Planning",
+   "level": "Mid",
+   "city": "AMN Tower",
+   "country": "India",
+   "region": "Asia Pacific",
+   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960713",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "yrs": 5,
+   "yrsMax": 15,
+   "skChecked": "2026-12-16",
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "larsen-and-toubro-lnt_pe_1960714",
+   "title": "Planning Engineer",
+   "emp": "Larsen & Toubro",
+   "type": "Contractor",
+   "disc": "Planning",
+   "level": "Mid",
+   "city": "AMN Tower",
+   "country": "India",
+   "region": "Asia Pacific",
+   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_PE_1960714",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "yrs": 5,
+   "yrsMax": 15,
+   "skChecked": "2026-12-16",
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "mcdermott-26005750",
+   "title": "Senior Planner",
+   "emp": "McDermott",
+   "type": "Contractor",
+   "disc": "Planning",
+   "level": "Senior",
+   "city": "Milan",
+   "country": "Italy",
+   "region": "Europe",
+   "url": "https://edsv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26005750",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "ch7kth82b",
+   "yrs": 7,
+   "yrsMax": 10,
+   "deg": "B:pm,business",
+   "rq": [
+    "The Senior Planner uses McDermott's Planning/Scheduling discipline practices and knowledge of internal or external issues to improve the Planning/Scheduling discipline within McDermott",
+    "They will act as a resource for colleagues with less experience and share their conceptual and practical expertise related to the Planning/Scheduling discipline",
+    "Perform schedule analysis using Project Management software including Primavera P6, Deltek Fuse & Risk, and Microsoft Project",
+    "Bachelor's degree in Project Management/Engineering/Construction/Business Management or equivalent combinations of technical training or experience required",
+    "7-10 years of EPCIC experience with Onshore or Offshore Oil and Gas or Power Generation related projects"
+   ],
+   "sector": [
+    "oilgas"
+   ],
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "mcdermott-26005776",
+   "title": "Senior Planner",
+   "emp": "McDermott",
+   "type": "Contractor",
+   "disc": "Planning",
+   "level": "Senior",
+   "city": "Chiswick",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://edsv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26005776",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "ch7kth82b",
+   "yrs": 7,
+   "yrsMax": 10,
+   "deg": "B:pm,business",
+   "rq": [
+    "The Senior Planner uses McDermott's Planning/Scheduling discipline practices and knowledge of internal or external issues to improve the Planning/Scheduling discipline within McDermott",
+    "They will act as a resource for colleagues with less experience and share their conceptual and practical expertise related to the Planning/Scheduling discipline",
+    "Perform schedule analysis using Project Management software including Primavera P6, Deltek Fuse & Risk, and Microsoft Project",
+    "Bachelor's degree in Project Management/Engineering/Construction/Business Management or equivalent combinations of technical training or experience required",
+    "7-10 years of EPCIC experience with Onshore or Offshore Oil and Gas or Power Generation related projects"
+   ],
+   "sector": [
+    "oilgas"
+   ],
+   "skChecked": "2026-12-16",
+   "fxChecked": "2026-12-16",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "mcdermott-26004519",
+   "title": "Manager Project Controls",
+   "emp": "McDermott",
+   "type": "Contractor",
+   "disc": "Project Controls",
+   "level": "Manager",
+   "city": "Chiswick",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "url": "https://edsv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26004519",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "ch0pi3ggh",
+   "yrs": 12,
+   "deg": "B:construction,business",
+   "rq": [
+    "The Manager Project Controls requires an in-depth understanding of Project Controls concepts, theories, principles, and basic knowledge of other related disciplines",
+    "Controls must be able to apply an understanding of the industry to improve effectiveness, provide guidance…",
+    "The Manager Project Controls impacts the level of service and the controls team’s ability to meet quality and timeliness objectives",
+    "Bachelor's degree in Engineering, Construction Management, Business Administration, or a related field",
+    "12+ years of experience in cost control or project controls roles within the EPCI industry"
+   ],
    "skChecked": "2026-12-16",
    "fxChecked": "2026-12-16",
    "fx": 1,
@@ -2097,6 +3108,10 @@
    "sk": "cgzh6po1s",
    "yrs": 3,
    "deg": "B:construction",
+   "skChecked": "2026-12-16",
+   "sector": [
+    "oilgas"
+   ],
    "rq": [
     "The Production Engineer applies their conceptual knowledge of Production and, with a moderate level of guidance and direction from colleagues and leadership…",
     "They will be responsible for analyzing possible solutions using standard procedures and building knowledge of the company, processes, and customers",
@@ -2104,12 +3119,8 @@
     "3+ years of experience in oil and gas with major contractor or consultant",
     "Familiar with the content and application of API RP2A, AISC, and AWS"
    ],
-   "sector": [
-    "oilgas"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -2128,12 +3139,47 @@
    "checked": "2026-12-16",
    "sk": "4xdkkfek4xs",
    "deg": "D:civil",
+   "skChecked": "2026-12-16",
    "rq": [
     "Become fully familiar with the Project Scope of Work, specifications, schedule, and inter-discipline requirements…",
     "High School graduate with a diploma in Civil or Structural disciplines or equivalent experience",
     "3 years minimum with a major contractor or consultant",
     "Knowledge of associated industry detailing standards Knowledge of 2D and/or 3D drafting systems (AutoCAD and/or MicroStation)",
     "Knowledge of E3D and/or S3D"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-12-16",
+   "fxV": 4,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "wood-34206",
+   "title": "Planner/Scheduler",
+   "emp": "Wood",
+   "type": "PMC",
+   "disc": "Planning",
+   "level": "Mid",
+   "city": "Narrows",
+   "country": "United States",
+   "region": "North America",
+   "url": "https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34206",
+   "posted": "2026-12-16",
+   "checked": "2026-12-16",
+   "sk": "4r21oj",
+   "deg": "B",
+   "rq": [
+    "Wood is currently recruiting for a Scheduler with experience in the chemical manufacturing industry",
+    "Authorization to work permanently in the U.S. without sponsorship required",
+    "Prepare Primavera P6 or Microsoft Project resource loaded schedules supporting various stages of a project as part of the project team",
+    "Five (5) or more years of relevant scheduling experience including experience building resource-loaded schedules",
+    "Practical applied experience in capital project scheduling, preferably associated with capital projects implemented in chemical or refining facilities"
+   ],
+   "elig": [
+    "nosponsor"
+   ],
+   "ben": [
+    "hybrid",
+    "training"
    ],
    "skChecked": "2026-12-16",
    "fxChecked": "2026-12-16",
@@ -2159,13 +3205,7 @@
    ],
    "sk": "ch7dg5ibk",
    "deg": "B:mechanical,electrical",
-   "rq": [
-    "Candidates must bring substantial technical engineering experience involving power generation, transmission and distribution, nuclear facilities, or industrial energy infrastructure",
-    "Bachelor's degree in Electrical, Mechanical, or Nuclear Engineering or a closely related engineering discipline",
-    "Active Professional Engineer (PE) license",
-    "Minimum 3 expert witness testimonies in depositions, arbitration, or court proceedings, including at least one within the past 4 years",
-    "Minimum fifteen (15) years of engineering experience involving power generation, transmission and distribution, nuclear facilities, or industrial power systems"
-   ],
+   "skChecked": "2026-12-16",
    "pay": [
     220000,
     220000,
@@ -2179,9 +3219,15 @@
     "leave",
     "training"
    ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
+   "rq": [
+    "Candidates must bring substantial technical engineering experience involving power generation, transmission and distribution, nuclear facilities, or industrial energy infrastructure",
+    "Bachelor's degree in Electrical, Mechanical, or Nuclear Engineering or a closely related engineering discipline",
+    "Active Professional Engineer (PE) license",
+    "Minimum 3 expert witness testimonies in depositions, arbitration, or court proceedings, including at least one within the past 4 years",
+    "Minimum fifteen (15) years of engineering experience involving power generation, transmission and distribution, nuclear facilities, or industrial power systems"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -2201,10 +3247,7 @@
    "sk": "4zths",
    "yrs": 5,
    "deg": "B:business",
-   "rq": [
-    "We have been innovating for more than 100 years and now we’re creating what’s next",
-    "5 years of previous similar experience (Internal Audit / Internal Control)"
-   ],
+   "skChecked": "2026-12-16",
    "ben": [
     "medical",
     "bonus",
@@ -2213,9 +3256,12 @@
     "training",
     "life"
    ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
+   "rq": [
+    "We have been innovating for more than 100 years and now we’re creating what’s next",
+    "5 years of previous similar experience (Internal Audit / Internal Control)"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -2235,6 +3281,7 @@
    "sk": "1e2yhe7z7k",
    "yrs": 15,
    "deg": "B",
+   "skChecked": "2026-12-16",
    "rq": [
     "PrQS qualified is strongly advantageous",
     "Pre-Contract / Pre-Development is absolutely essential",
@@ -2242,9 +3289,8 @@
     "Ability to translate technical cost information into simple, practical messages",
     "Collaborative mindset, communication skills and the ability to influence early decisions"
    ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -2268,12 +3314,7 @@
    "yrs": 3,
    "yrsMax": 5,
    "deg": "B:qs,construction",
-   "rq": [
-    "Bachelor’s degree in construction management, cost management, quantity surveying, engineering or field related to construction",
-    "Minimum 3-5 years of relevant experience working in a cost management role in the construction industry",
-    "RICS accredited or working towards it is valuable",
-    "Good knowledge of construction industry technical matters, such as different procurement routes, value management, and value engineering"
-   ],
+   "skChecked": "2026-12-16",
    "pay": [
     100000,
     115000,
@@ -2284,9 +3325,14 @@
     "bonus",
     "hybrid"
    ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
+   "rq": [
+    "Bachelor’s degree in construction management, cost management, quantity surveying, engineering or field related to construction",
+    "Minimum 3-5 years of relevant experience working in a cost management role in the construction industry",
+    "RICS accredited or working towards it is valuable",
+    "Good knowledge of construction industry technical matters, such as different procurement routes, value management, and value engineering"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -2310,6 +3356,10 @@
    "yrs": 5,
    "yrsMax": 7,
    "deg": "B:qs,construction,business",
+   "skChecked": "2026-12-16",
+   "ben": [
+    "hybrid"
+   ],
    "rq": [
     "The successful candidate will support a high-profile, multi-phase development with significant capital investment and construction complexity, requiring stakeholder management…",
     "Excellent communication skills and be comfortable operating in a client-facing environment",
@@ -2317,12 +3367,8 @@
     "SOX control responsibilities may be part of this role and must be adhered to where applicable",
     "Bachelor’s degree in Construction Management, Cost Management, Quantity Surveying, Engineering, or a related construction field"
    ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -2343,13 +3389,7 @@
    "yrs": 5,
    "yrsMax": 7,
    "deg": "B:qs,construction,business",
-   "rq": [
-    "This leadership position requires a understanding of the full cost management lifecycle, from planning and design through construction and closeout…",
-    "Display excellence in leadership and service delivery on commissions is in line with the conditions of appointment",
-    "Bachelor’s degree in construction management, cost management, quantity surveying, engineering or field related to construction",
-    "Minimum 5-7 years of relevant experience working in a cost management role in the construction industry",
-    "RICS accredited or working towards it is preferred"
-   ],
+   "skChecked": "2026-12-16",
    "pay": [
     130000,
     155000,
@@ -2360,9 +3400,15 @@
     "bonus",
     "hybrid"
    ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
+   "rq": [
+    "This leadership position requires a understanding of the full cost management lifecycle, from planning and design through construction and closeout…",
+    "Display excellence in leadership and service delivery on commissions is in line with the conditions of appointment",
+    "Bachelor’s degree in construction management, cost management, quantity surveying, engineering or field related to construction",
+    "Minimum 5-7 years of relevant experience working in a cost management role in the construction industry",
+    "RICS accredited or working towards it is preferred"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -2386,6 +3432,11 @@
    "yrs": 3,
    "yrsMax": 5,
    "deg": "B:architecture",
+   "skChecked": "2026-12-16",
+   "ben": [
+    "hybrid",
+    "training"
+   ],
    "rq": [
     "Apply knowledge of own discipline and how own discipline integrates with others to achieve team and departmental objectives",
     "Bachelor's Degree preferred with 3-5 years of relevant experience",
@@ -2393,13 +3444,8 @@
     "Licensure as either a Professional Engineer or Registered Architect is desired",
     "Experience in the areas of staffing, selection, training, development, coaching, mentoring, measuring, appraising, and rewarding performance and retention preferred"
    ],
-   "ben": [
-    "hybrid",
-    "training"
-   ],
-   "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -2419,8 +3465,8 @@
    "yrs": 10,
    "yrsMax": 12,
    "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -2440,8 +3486,8 @@
    "yrs": 6,
    "yrsMax": 10,
    "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -2461,8 +3507,8 @@
    "yrs": 5,
    "yrsMax": 7,
    "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -2482,8 +3528,8 @@
    "yrs": 5,
    "yrsMax": 20,
    "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -2503,8 +3549,8 @@
    "yrs": 5,
    "yrsMax": 20,
    "skChecked": "2026-12-16",
-   "fxChecked": "2026-12-16",
    "fx": 1,
+   "fxChecked": "2026-12-16",
    "fxV": 4,
    "firstSeen": "2026-12-16"
   },
@@ -4038,39 +5084,6 @@
     "Experience on hyperscale or colocation data centre developments",
     "Familiarity with cost estimating software (e.g. CostX) and advanced Excel",
     "Preferred degree or equivalent in Quantity Surveying, Building Services Engineering, or related disciplines"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-12-15",
-   "fxV": 4,
-   "firstSeen": "2026-12-15"
-  },
-  {
-   "id": "turner-and-townsend-744000167230551",
-   "title": "Senior Construction Project Manager",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Project Management",
-   "level": "Manager",
-   "city": "Jackson",
-   "country": "United States",
-   "region": "North America",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167230551",
-   "posted": "2026-12-15",
-   "checked": "2026-12-16",
-   "sk": "chg9x4jdc",
-   "yrs": 5,
-   "yrsMax": 7,
-   "deg": "B:civil,construction,pm",
-   "skChecked": "2026-12-15",
-   "ben": [
-    "hybrid"
-   ],
-   "rq": [
-    "Production of formal project status reports and other reports as required",
-    "Bachelor’s degree in construction management, civil engineering, or applicable bachelor’s degree and or equivalent experience",
-    "Minimum 5-7 years of relevant project management experience",
-    "The ability to work effectively and collaboratively with the broader team",
-    "Proficiency in Excel, Word, PowerPoint, Outlook, Procore, and construction project management tools"
    ],
    "fx": 1,
    "fxChecked": "2026-12-15",
@@ -7153,7 +8166,7 @@
   },
   {
    "id": "wsp-trcr_2026-27076",
-   "title": "Manager - Project Management",
+   "title": "Project Manager – Transmission & Distribution",
    "emp": "WSP",
    "type": "PMC",
    "disc": "Project Management",
@@ -7189,7 +8202,7 @@
   },
   {
    "id": "wsp-trcr_2026-27073",
-   "title": "Senior Project Manager II",
+   "title": "Senior Project Manager II- Power Delivery",
    "emp": "WSP",
    "type": "PMC",
    "disc": "Project Management",
@@ -7200,15 +8213,15 @@
    "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27073",
    "posted": "2026-10-14",
    "checked": "2026-12-16",
+   "sector": [
+    "energy"
+   ],
    "sk": "clmi9a4us",
    "yrs": 15,
    "deg": "B:civil,mechanical,electrical",
    "skChecked": "2026-12-15",
    "elig": [
     "chartered"
-   ],
-   "sector": [
-    "energy"
    ],
    "ben": [
     "medical",
@@ -13147,45 +14160,6 @@
    "firstSeen": "2026-12-11"
   },
   {
-   "id": "aecom-744000166545559",
-   "title": "Senior Project Manager - Brooklyn",
-   "emp": "AECOM",
-   "type": "PMC",
-   "disc": "Project Management",
-   "level": "Manager",
-   "city": "New York",
-   "country": "United States",
-   "region": "North America",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000166545559",
-   "posted": "2026-12-10",
-   "checked": "2026-12-16",
-   "sk": "ch0guvshs",
-   "yrs": 10,
-   "deg": "B:construction,architecture",
-   "skChecked": "2026-12-11",
-   "sector": [
-    "water"
-   ],
-   "ben": [
-    "medical",
-    "pension",
-    "leave",
-    "training",
-    "shares"
-   ],
-   "rq": [
-    "Bachelor's degree in Construction Management, Engineering, Architecture or related field + 10 years of experience in construction projects of various complexity…",
-    "Experience with working as a Consultant (Owner’s Representative role) and/or Contractor (Project Manager or greater role)",
-    "15 years of experience in construction projects, including 7 years in a leadership capacity",
-    "Experience interfacing with NYC agencies with jurisdiction",
-    "Strong leadership, communication, and problem-solving skills with the ability to build relationships and foster a collaborative work environment"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-12-11",
-   "fxV": 4,
-   "firstSeen": "2026-12-11"
-  },
-  {
    "id": "aecom-744000166545509",
    "title": "Construction Project Manager V",
    "emp": "AECOM",
@@ -14075,38 +15049,6 @@
     "PMP certification is highly desirable",
     "Proficient in the Microsoft Office Suite (Outlook, Word, Excel, and PowerPoint) and project scheduling software such as Microsoft Project or Primavera P6",
     "Coverage of one professional membership or license fee per year, if directly related to your role"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-12-11",
-   "fxV": 4,
-   "firstSeen": "2026-12-11"
-  },
-  {
-   "id": "turner-and-townsend-744000166523569",
-   "title": "Cost Engineer",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Mid",
-   "city": "Santiago",
-   "country": "Chile",
-   "region": "Latin America",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000166523569",
-   "posted": "2026-12-10",
-   "checked": "2026-12-16",
-   "sk": "10hilts",
-   "deg": "B",
-   "skChecked": "2026-12-11",
-   "sector": [
-    "datacentre"
-   ],
-   "ben": [
-    "hybrid"
-   ],
-   "rq": [
-    "Turner & Townsend is a global consultancy, applying technical excellence in their work across the real estate, infrastructure, and natural resources sectors",
-    "Our clients value our proactive approach, depth of expertise, integrity, and the quality we deliver",
-    "We welcome applications from all qualified candidates regardless of gender, race, ethnicity, age, sexual orientation, gender identity, religion, or background"
    ],
    "fx": 1,
    "fxChecked": "2026-12-11",
@@ -21619,41 +22561,6 @@
    "firstSeen": "2026-12-08"
   },
   {
-   "id": "turner-and-townsend-744000165838456",
-   "title": "Project Manager",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Project Management",
-   "level": "Manager",
-   "city": "USA wide",
-   "country": "United States",
-   "region": "North America",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165838456",
-   "posted": "2026-12-07",
-   "checked": "2026-12-16",
-   "sk": "ch8djxo8w",
-   "yrs": 2,
-   "deg": "B",
-   "skChecked": "2026-12-08",
-   "elig": [
-    "nosponsor"
-   ],
-   "ben": [
-    "hybrid"
-   ],
-   "rq": [
-    "Apply general knowledge of standard principles and techniques/procedures to accomplish assigned tasks and address routine problems",
-    "Have a broad understanding and knowledge of your field and some knowledge of several job subject areas within the function",
-    "Applicants must be currently authorized to work in the United States without the need for visa sponsorship now or in the future",
-    "Bachelor's Degree preferred with 2+ years of relevant experience including at least 2 years of experience in construction project management…",
-    "Instead of a degree, a combination of experience and education will be considered"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-12-08",
-   "fxV": 4,
-   "firstSeen": "2026-12-08"
-  },
-  {
    "id": "turner-and-townsend-744000165836059",
    "title": "Project Planner / Scheduler",
    "emp": "Turner & Townsend",
@@ -24034,45 +24941,6 @@
    "firstSeen": "2026-12-04"
   },
   {
-   "id": "aecom-744000165319232",
-   "title": "Program Manager - Aviation",
-   "emp": "AECOM",
-   "type": "PMC",
-   "disc": "Project Management",
-   "level": "Manager",
-   "city": "Arizona City",
-   "country": "United States",
-   "region": "North America",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000165319232",
-   "posted": "2026-12-04",
-   "checked": "2026-12-16",
-   "sector": [
-    "aviation"
-   ],
-   "sk": "chwc7hs74",
-   "yrs": 12,
-   "deg": "B:business",
-   "skChecked": "2026-12-04",
-   "ben": [
-    "medical",
-    "pension",
-    "leave",
-    "training",
-    "shares"
-   ],
-   "rq": [
-    "By connecting our expertise across services, markets, and geographies, we manage outcome-driven projects that deliver social, economic and environmental value",
-    "BA/BS and 12+ years of related experience in program or project management for aviation infrastructure projects or demonstrated equivalency of experience and/or education…",
-    "Master’s degree in Engineering, Planning, Business Administration, or related discipline",
-    "PMP certification or equivalent",
-    "Demonstrated ability to lead large, cross-functional teams and manage client relationships at the executive level"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-12-04",
-   "fxV": 4,
-   "firstSeen": "2026-12-04"
-  },
-  {
    "id": "aecom-744000165319739",
    "title": "Project Manager - Advanced Manufacturing",
    "emp": "AECOM",
@@ -25218,45 +26086,6 @@
     "Excellent verbal and written communication skills to ensure appropriate communications and coordination across project delivery teams, stakeholders, and vendors",
     "Bachelor or Postgraduate degree in Engineering, Construction Management, Architecture or a related field",
     "Project Management (or PMP), Engineering or a related field"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-12-04",
-   "fxV": 4,
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "turner-and-townsend-744000165319279",
-   "title": "Cost Manager / Quantity Surveyor – Financial Construction",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Manager",
-   "city": "USA wide",
-   "country": "United States",
-   "region": "North America",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165319279",
-   "posted": "2026-12-04",
-   "checked": "2026-12-16",
-   "sk": "conrprg8w",
-   "yrs": 3,
-   "yrsMax": 5,
-   "deg": "B:qs,construction",
-   "skChecked": "2026-12-04",
-   "pay": [
-    110000,
-    135000,
-    "USD",
-    "year"
-   ],
-   "ben": [
-    "bonus",
-    "hybrid"
-   ],
-   "rq": [
-    "Bachelor’s degree in construction management, cost management, quantity surveying, engineering or field related to construction",
-    "Minimum 3-5 years of relevant experience working in a cost management role in the construction industry",
-    "RICS accredited or working towards it is valuable",
-    "Good knowledge of construction industry technical matters, such as different procurement routes, value management, and value engineering"
    ],
    "fx": 1,
    "fxChecked": "2026-12-04",
@@ -29997,84 +30826,6 @@
     "Minimum 3-5 years of experience in cost management, quantity surveying, estimating, cost controls, or commercial management within the construction industry",
     "Knowledge of procurement strategies, contract administration, value engineering, and cost management principles",
     "Familiarity with cost estimating, quantity take-off, and project controls software"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-12-03",
-   "fxV": 4,
-   "firstSeen": "2026-12-03"
-  },
-  {
-   "id": "turner-and-townsend-744000164893529",
-   "title": "Associate Director - Cost Manager / Quantity Surveyor",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Director",
-   "city": "Columbus",
-   "country": "United States",
-   "region": "North America",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000164893529",
-   "posted": "2026-12-02",
-   "checked": "2026-12-16",
-   "sk": "crjcrzo5g",
-   "yrs": 8,
-   "deg": "B:qs,construction",
-   "skChecked": "2026-12-03",
-   "elig": [
-    "chartered"
-   ],
-   "sector": [
-    "datacentre"
-   ],
-   "ben": [
-    "hybrid",
-    "training"
-   ],
-   "rq": [
-    "Excellent communication skills and be comfortable operating in a client-facing environment",
-    "SOX control responsibilities may be part of this role and must be adhered to where applicable",
-    "Bachelor's degree in Construction Management, Quantity Surveying, Cost Management, Engineering, or a related field",
-    "Advanced degree preferred",
-    "Minimum 8 years of experience in cost management, quantity surveying, estimating, cost controls, or commercial management within the construction industry"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-12-03",
-   "fxV": 4,
-   "firstSeen": "2026-12-03"
-  },
-  {
-   "id": "turner-and-townsend-744000164893449",
-   "title": "Associate Director - Cost Manager / Quantity Surveyor",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Cost & Commercial",
-   "level": "Director",
-   "city": "New Albany",
-   "country": "United States",
-   "region": "North America",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000164893449",
-   "posted": "2026-12-02",
-   "checked": "2026-12-16",
-   "sk": "crjcrzo5g",
-   "yrs": 8,
-   "deg": "B:qs,construction",
-   "skChecked": "2026-12-03",
-   "elig": [
-    "chartered"
-   ],
-   "sector": [
-    "datacentre"
-   ],
-   "ben": [
-    "hybrid",
-    "training"
-   ],
-   "rq": [
-    "Excellent communication skills and be comfortable operating in a client-facing environment",
-    "SOX control responsibilities may be part of this role and must be adhered to where applicable",
-    "Bachelor's degree in Construction Management, Quantity Surveying, Cost Management, Engineering, or a related field",
-    "Advanced degree preferred",
-    "Minimum 8 years of experience in cost management, quantity surveying, estimating, cost controls, or commercial management within the construction industry"
    ],
    "fx": 1,
    "fxChecked": "2026-12-03",
@@ -37599,39 +38350,6 @@
    "firstSeen": "2026-11-27"
   },
   {
-   "id": "wood-33891",
-   "title": "Procurement & Subcontracts Lead",
-   "emp": "Wood",
-   "type": "PMC",
-   "disc": "Contracts",
-   "level": "Manager",
-   "city": "Chinchilla",
-   "country": "Australia",
-   "region": "Asia Pacific",
-   "url": "https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/33891",
-   "posted": "2026-11-27",
-   "checked": "2026-12-16",
-   "sk": "1036e4g",
-   "yrs": 10,
-   "yrsMax": 15,
-   "deg": "B",
-   "skChecked": "2026-11-27",
-   "sector": [
-    "energy"
-   ],
-   "rq": [
-    "In this role you will work closely with a range of internal and external stakeholders, providing you with an opportunity to build on your existing experience within the resources industry",
-    "Imparting knowledge of commercial terms and conditions, interfacing with Wood legal/commercial experts and, under guidance…",
-    "Review and manage progress claims and prepare progress payment certificates",
-    "Educated to Degree level (law, commercial), vocational equivalent qualifications",
-    "Demonstrated 10-15 years applicable Resources Industry"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-11-27",
-   "fxV": 4,
-   "firstSeen": "2026-11-27"
-  },
-  {
    "id": "turner-and-townsend-744000163907980",
    "title": "Senior Construction Manager | Hotel Construction Development, Caribbean",
    "emp": "Turner & Townsend",
@@ -37887,46 +38605,6 @@
     "Proven ability to establish and lead effective programme planning, governance and delivery frameworks, setting clear team goals, objectives and priorities, and establishing defined roles…",
     "Demonstrable experience in developing, documenting and implementing best practice delivery frameworks, policies, procedures, processes and standards to drive consistency…",
     "You will help us foster a safe and respectful workplace, where we invite everyone to bring their whole selves to work using their unique talents…"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-11-26",
-   "fxV": 4,
-   "firstSeen": "2026-11-26"
-  },
-  {
-   "id": "aecom-744000163865449",
-   "title": "Assistant Project Manager - Urban Advisory",
-   "emp": "AECOM",
-   "type": "PMC",
-   "disc": "Project Management",
-   "level": "Mid",
-   "city": "Dubai",
-   "country": "UAE",
-   "region": "GCC",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000163865449",
-   "posted": "2026-11-26",
-   "checked": "2026-12-16",
-   "sk": "107j0gi",
-   "yrs": 1,
-   "yrsMax": 3,
-   "deg": "B",
-   "skChecked": "2026-11-26",
-   "sector": [
-    "water"
-   ],
-   "ben": [
-    "medical",
-    "pension",
-    "leave",
-    "training",
-    "shares"
-   ],
-   "rq": [
-    "The ideal candidate will demonstrate organizational skills, excellent communication abilities, and a commitment to ensuring projects are executed efficiently and to the highest standards",
-    "1-3 years of experience in project coordination, project administration, or related field",
-    "Strong proficiency with Microsoft Office Suite (Word, Excel, PowerPoint)",
-    "Excellent time management and organizational skills",
-    "Demonstrated ability to manage multiple tasks and priorities simultaneously"
    ],
    "fx": 1,
    "fxChecked": "2026-11-26",
@@ -38425,39 +39103,6 @@
    "fxV": 4,
    "firstSeen": "2026-11-26",
    "ap": 13
-  },
-  {
-   "id": "wood-33815",
-   "title": "Procurement & Subcontracts Lead",
-   "emp": "Wood",
-   "type": "PMC",
-   "disc": "Contracts",
-   "level": "Manager",
-   "city": "Brisbane",
-   "country": "Australia",
-   "region": "Asia Pacific",
-   "url": "https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/33815",
-   "posted": "2026-11-26",
-   "checked": "2026-12-16",
-   "sk": "1036e4g",
-   "yrs": 10,
-   "yrsMax": 15,
-   "deg": "B",
-   "skChecked": "2026-11-26",
-   "sector": [
-    "energy"
-   ],
-   "rq": [
-    "In this role you will work closely with a range of internal and external stakeholders, providing you with an opportunity to build on your existing experience within the resources industry",
-    "Imparting knowledge of commercial terms and conditions, interfacing with Wood legal/commercial experts and, under guidance…",
-    "Review and manage progress claims and prepare progress payment certificates",
-    "Educated to Degree level (law, commercial), vocational equivalent qualifications",
-    "Demonstrated 10-15 years applicable Resources Industry"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-11-26",
-   "fxV": 4,
-   "firstSeen": "2026-11-26"
   },
   {
    "id": "honeywell-162774",
@@ -42837,42 +43482,6 @@
    "firstSeen": "2026-11-24"
   },
   {
-   "id": "turner-and-townsend-744000163275149",
-   "title": "Head of Projects - Industrial and Logistics",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Project Management",
-   "level": "Director",
-   "city": "Indianapolis",
-   "country": "United States",
-   "region": "North America",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000163275149",
-   "posted": "2026-11-23",
-   "checked": "2026-12-16",
-   "sector": [
-    "industrial"
-   ],
-   "sk": "ch0he8i6c",
-   "yrs": 12,
-   "deg": "B:construction,architecture,business",
-   "skChecked": "2026-11-24",
-   "ben": [
-    "hybrid",
-    "training"
-   ],
-   "rq": [
-    "This individual will be responsible for ensuring service excellence in terms of service delivery, continued growth of our project management service offering including client engagement…",
-    "Undertake internal BMS audits, and coordinate and represent the office for external audits undertaken by the external certification authority",
-    "Bachelor’s degree in construction management, architecture, engineering or field related to construction",
-    "Graduate degree in construction management, architecture, or engineering is preferred",
-    "12+ years of relevant construction project management experience"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-11-24",
-   "fxV": 4,
-   "firstSeen": "2026-11-24"
-  },
-  {
    "id": "honeywell-161873",
    "title": "Senior Program Manager",
    "emp": "Honeywell",
@@ -43088,39 +43697,6 @@
    "rq": [
     "Bachelor's Degree in Building / Quantity Surveying or equivalent qualification",
     "4 years of experience within pre and post contract in consultancy / main contractor environment"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-11-23",
-   "fxV": 4,
-   "firstSeen": "2026-11-23"
-  },
-  {
-   "id": "turner-and-townsend-744000163272746",
-   "title": "Head of Projects",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Project Management",
-   "level": "Director",
-   "city": "Atlanta",
-   "country": "United States",
-   "region": "North America",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000163272746",
-   "posted": "2026-11-23",
-   "checked": "2026-12-16",
-   "sk": "ch0he8i6c",
-   "yrs": 12,
-   "deg": "B:construction,architecture,business",
-   "skChecked": "2026-11-23",
-   "ben": [
-    "hybrid",
-    "training"
-   ],
-   "rq": [
-    "This individual will be responsible for ensuring service excellence in terms of service delivery, continued growth of our project management service offering including client engagement…",
-    "Undertake internal BMS audits, and coordinate and represent the office for external audits undertaken by the external certification authority",
-    "Bachelor’s degree in construction management, architecture, engineering or field related to construction",
-    "Graduate degree in construction management, architecture, or engineering is preferred",
-    "12+ years of relevant construction project management experience"
    ],
    "fx": 1,
    "fxChecked": "2026-11-23",
@@ -52327,42 +52903,6 @@
    "firstSeen": "2026-11-17"
   },
   {
-   "id": "wood-33674",
-   "title": "Construction Manager",
-   "emp": "Wood",
-   "type": "PMC",
-   "disc": "Project Management",
-   "level": "Manager",
-   "city": "Brisbane",
-   "country": "Australia",
-   "region": "Asia Pacific",
-   "url": "https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/33674",
-   "posted": "2026-11-16",
-   "checked": "2026-12-16",
-   "sk": "7w4g7wg",
-   "yrs": 15,
-   "deg": "B",
-   "skChecked": "2026-11-17",
-   "sector": [
-    "oilgas"
-   ],
-   "ben": [
-    "hybrid",
-    "training"
-   ],
-   "rq": [
-    "Demonstrates the ability to manage uncertainty to achieve a balance in the competing demands of the business",
-    "Demonstrates ability to develop long and short-term service relationships that are cost efficient",
-    "Minimum 15 years’ experience in construction management / supervision and general project engineering in oil and gas industry",
-    "Proven experience in sub-contractor management",
-    "Proven experience in portfolio management"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-11-17",
-   "fxV": 4,
-   "firstSeen": "2026-11-17"
-  },
-  {
    "id": "pma-consultants-97361317-ce5d-4ca8-af78-3aafc3f684b8",
    "title": "Project Controls",
    "emp": "PMA Consultants",
@@ -53984,44 +54524,6 @@
    "firstSeen": "2026-11-14"
   },
   {
-   "id": "wsp-93138",
-   "title": "Senior Civil Engineer / Project Manager, Water & Wastewater",
-   "emp": "WSP",
-   "type": "PMC",
-   "disc": "Project Management",
-   "level": "Manager",
-   "city": "Winnipeg",
-   "country": "Canada",
-   "region": "North America",
-   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/93138",
-   "posted": "2026-11-13",
-   "checked": "2026-12-16",
-   "sector": [
-    "water"
-   ],
-   "sk": "ch7dvg4y8",
-   "yrs": 8,
-   "deg": "B:civil,mechanical,business",
-   "skChecked": "2026-11-13",
-   "pay": [
-    104100,
-    138000,
-    "USD",
-    "year"
-   ],
-   "rq": [
-    "With an unmatched breadth and depth of engineering, advisory and science-based expertise, our global minds unite to power local solutions",
-    "Your expertise will drive sustainable solutions and create lasting impact",
-    "Champion technical excellence in preliminary and detailed design for water supply, sanitary sewer, and stormwater systems",
-    "You bring 8+ years of hands-on experience in municipal water and wastewater projects, with proven success in project delivery",
-    "You hold a Bachelor’s degree in Civil, Environmental, or Mechanical Engineering (Master’s degree is an asset)"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-11-13",
-   "fxV": 4,
-   "firstSeen": "2026-11-13"
-  },
-  {
    "id": "wsp-98812",
    "title": "Principal / Associate NEC Project Manager",
    "emp": "WSP",
@@ -54047,44 +54549,6 @@
     "Visit and work from project sites as required, engaging with clients, contractors and delivery teams to understand progress…",
     "Build trusted client relationships while mentoring colleagues, sharing NEC expertise and contributing to bids, frameworks and the continued growth of our Construction Management service",
     "Strong client-side project or contract management experience within highways, transport, civil engineering, infrastructure or construction"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-11-13",
-   "fxV": 4,
-   "firstSeen": "2026-11-13"
-  },
-  {
-   "id": "wsp-93134",
-   "title": "Senior Water & Wastewater Process Engineer/Project Manager",
-   "emp": "WSP",
-   "type": "PMC",
-   "disc": "Project Management",
-   "level": "Manager",
-   "city": "Winnipeg",
-   "country": "Canada",
-   "region": "North America",
-   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/93134",
-   "posted": "2026-11-13",
-   "checked": "2026-12-16",
-   "sector": [
-    "water"
-   ],
-   "sk": "ch7dvg4xs",
-   "yrs": 10,
-   "deg": "B:civil,mechanical,business",
-   "skChecked": "2026-11-13",
-   "pay": [
-    114600,
-    151800,
-    "USD",
-    "year"
-   ],
-   "rq": [
-    "With an unmatched breadth and depth of engineering, advisory and science-based expertise, our global minds unite to power local solutions",
-    "10+ years of technical expertise in water/wastewater treatment design and project delivery",
-    "Bachelor’s degree in civil, environmental, or mechanical engineering",
-    "Master’s degree is an asset",
-    "Proven ability to lead projects independently and manage complex, multi-disciplinary teams"
    ],
    "fx": 1,
    "fxChecked": "2026-11-13",
@@ -64399,7 +64863,7 @@
   },
   {
    "id": "wsp-98353",
-   "title": "Project Control Analyst",
+   "title": "Intermediate Project Control Analyst",
    "emp": "WSP",
    "type": "PMC",
    "disc": "Project Controls",
@@ -75022,47 +75486,6 @@
    "firstSeen": "2026-11-04"
   },
   {
-   "id": "turner-and-townsend-744000156395789",
-   "title": "Senior Project Manager (Fixed-Term)",
-   "emp": "Turner & Townsend",
-   "type": "PMC",
-   "disc": "Project Management",
-   "level": "Manager",
-   "city": "Toronto",
-   "country": "Canada",
-   "region": "North America",
-   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000156395789",
-   "posted": "2026-10-19",
-   "checked": "2026-12-16",
-   "sk": "ci3yb3uhj",
-   "yrs": 6,
-   "deg": "B:construction,architecture,pm",
-   "skChecked": "2026-11-04",
-   "pay": [
-    95000,
-    120000,
-    "USD",
-    "year"
-   ],
-   "ben": [
-    "medical",
-    "pension",
-    "hybrid",
-    "training"
-   ],
-   "rq": [
-    "Minimum 6 years of experience as a Project Manager managing or supervising construction and fit-out projects",
-    "Experience delivering retail, commercial, and/or corporate office fit-out projects is required",
-    "Experience with workplace projects, tenant improvements, office relocations, workplace modernization initiatives, and occupied-space renovations is considered a asset",
-    "Bachelor's degree in Engineering, Architecture, Construction Management, Project Management, or a related field",
-    "PMP certification is highly desirable"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-11-04",
-   "fxV": 4,
-   "firstSeen": "2026-11-04"
-  },
-  {
    "id": "turner-and-townsend-744000156394949",
    "title": "Cost Consultant - Loan Monitoring",
    "emp": "Turner & Townsend",
@@ -75608,41 +76031,6 @@
     "Support compliance with relevant project governance, Security-by-Design (SBD), sustainability/certification, and operational-readiness requirements",
     "Degree or diploma in Engineering, Construction Management, Project Management, or a related discipline",
     "Familiarity with testing & commissioning, systems integration, operational readiness, IST, authority submissions, and handover processes would be advantageous"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-11-04",
-   "fxV": 4,
-   "firstSeen": "2026-11-04"
-  },
-  {
-   "id": "wsp-97690",
-   "title": "Financial Project Controller",
-   "emp": "WSP",
-   "type": "PMC",
-   "disc": "Project Controls",
-   "level": "Mid",
-   "city": "Edmonton",
-   "country": "Canada",
-   "region": "North America",
-   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97690",
-   "posted": "2026-10-16",
-   "checked": "2026-12-16",
-   "sk": "4xq1s5e2sr4",
-   "yrs": 15,
-   "deg": "D:business",
-   "skChecked": "2026-11-04",
-   "pay": [
-    50500,
-    66800,
-    "USD",
-    "year"
-   ],
-   "rq": [
-    "With an unmatched breadth and depth of engineering, advisory and science-based expertise, our global minds unite to power local solutions",
-    "The team consists of environmental technicians, project coordinators, project managers, technical experts, and qualified professionals",
-    "We have been providing contaminated site program management services to the worlds most technically focused companies for over 15 years",
-    "Post-secondary diploma or degree in accounting/finance, business administration, or other related discipline",
-    "Minimum 3 years of experience in project controls, project finance, cost control, scheduling, or project management support"
    ],
    "fx": 1,
    "fxChecked": "2026-11-04",
@@ -79455,42 +79843,6 @@
    "firstSeen": "2026-11-04"
   },
   {
-   "id": "wood-32740",
-   "title": "Senior Construction Manager",
-   "emp": "Wood",
-   "type": "PMC",
-   "disc": "Project Management",
-   "level": "Manager",
-   "city": "Chinchilla",
-   "country": "Australia",
-   "region": "Asia Pacific",
-   "url": "https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32740",
-   "posted": "2026-10-08",
-   "checked": "2026-12-16",
-   "sk": "7w52ozk",
-   "yrs": 15,
-   "deg": "B",
-   "skChecked": "2026-11-04",
-   "sector": [
-    "oilgas"
-   ],
-   "ben": [
-    "hybrid",
-    "training"
-   ],
-   "rq": [
-    "Demonstrates the ability to manage uncertainty to achieve a balance in the competing demands of the business",
-    "Demonstrates ability to develop long and short term service relationships that are cost efficient",
-    "Demonstrates sound, fact-based decision making, and the ability to work collaboratively with colleagues, clients and contractors to help teams achieve goals",
-    "Minimum 15 years’ experience in construction management / supervision and general project engineering in oil and gas industry",
-    "Proven experience in the management of office, site construction, and commissioning teams"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-11-04",
-   "fxV": 4,
-   "firstSeen": "2026-11-04"
-  },
-  {
    "id": "wsp-97124",
    "title": "Senior Project Management - Land Development",
    "emp": "WSP",
@@ -82421,47 +82773,6 @@
     "A Bachelor of Science degree in Electrical Engineering / Electrical Controls Engineering, with 6+ years of industry related experience",
     "Proficiency with AutoCAD or other drafting software",
     "Electrical engineering / automation experience in manufacturing / industrial environments"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-11-04",
-   "fxV": 4,
-   "firstSeen": "2026-11-04"
-  },
-  {
-   "id": "wsp-96498",
-   "title": "Technical Lead & Project Manager (Roofing), Building Sciences",
-   "emp": "WSP",
-   "type": "PMC",
-   "disc": "Project Management",
-   "level": "Manager",
-   "city": "Toronto",
-   "country": "Canada",
-   "region": "North America",
-   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96498",
-   "posted": "2026-09-29",
-   "checked": "2026-12-16",
-   "sector": [
-    "buildings"
-   ],
-   "sk": "18ced1tksu8",
-   "yrs": 8,
-   "deg": "B:business",
-   "skChecked": "2026-11-04",
-   "elig": [
-    "chartered"
-   ],
-   "pay": [
-    114600,
-    151800,
-    "USD",
-    "year"
-   ],
-   "rq": [
-    "With an unmatched breadth and depth of engineering, advisory and science-based expertise, our global minds unite to power local solutions",
-    "Thornhill, bringing together expertise in building envelope engineering, material science, restoration engineering, constructability, project management, cost estimating…",
-    "We work as trusted advisors, delivering practical, value-driven solutions backed by deep technical expertise and an understanding of the built environment",
-    "Champion WSP's commitment to quality, safety, environmental stewardship, collaboration, and technical excellence",
-    "8+ years of progressive experience delivering building sciences, restoration engineering, or building envelope projects within Ontario"
    ],
    "fx": 1,
    "fxChecked": "2026-11-04",
@@ -98584,34 +98895,6 @@
     "Proven ability to engage and communicate effectively with stakeholders at all levels across the organisation",
     "Strong influencing and interpersonal skills, with the ability to support and motivate teams in the delivery of high-risk, high-value, and complex projects and programmes",
     "Demonstrated ability to work effectively within a collaborative team environment"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-11-02",
-   "fxV": 4,
-   "firstSeen": "2026-10-02"
-  },
-  {
-   "id": "wood-32627",
-   "title": "EPCM Project Director",
-   "emp": "Wood",
-   "type": "PMC",
-   "disc": "Project Management",
-   "level": "Director",
-   "city": "Brisbane",
-   "country": "Australia",
-   "region": "Asia Pacific",
-   "url": "https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32627",
-   "posted": "2026-10-02",
-   "checked": "2026-12-16",
-   "sk": "ch0ijftvk",
-   "yrs": 20,
-   "deg": "B:engineering",
-   "skChecked": "2026-11-02",
-   "rq": [
-    "Proven track record in directly project managing large-scale greenfield projects with 20+ years of direct project management experience",
-    "Stakeholder Management: Strong ability to engage and coordinate with various stakeholders",
-    "Excellent leadership skills to guide multidisciplinary teams and foster a collaborative working environment",
-    "Ability to anticipate and address challenges proactively, ensuring project milestones are met on time and within budget"
    ],
    "fx": 1,
    "fxChecked": "2026-11-02",
