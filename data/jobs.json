@@ -20,13 +20,7 @@
    "sk": "cgzhbpaf4",
    "yrs": 10,
    "deg": "B:civil",
-   "rq": [
-    "Manager, with a focus on water/wastewater infrastructure design, with in-depth design engineering experience in municipal public right-of-way conveyance and pumping systems…",
-    "This technical leadership role within AECOM offers an exciting opportunity to focus on a mix of client business growth, technical leadership in municipal conveyance design…",
-    "The appropriately qualified applicant will be a seller/doer and have the opportunity to manage and work with an established team of professional engineers on a variety of water, wastewater…",
-    "Must be a licensed Professional Engineer",
-    "A valid driver’s license is required, along with the ability to pass a Motor Vehicle Records (MVR) check in accordance with company policy"
-   ],
+   "skChecked": "2026-12-19",
    "elig": [
     "chartered"
    ],
@@ -37,9 +31,15 @@
     "training",
     "shares"
    ],
-   "skChecked": "2026-12-19",
-   "fxChecked": "2026-12-19",
+   "rq": [
+    "Manager, with a focus on water/wastewater infrastructure design, with in-depth design engineering experience in municipal public right-of-way conveyance and pumping systems…",
+    "This technical leadership role within AECOM offers an exciting opportunity to focus on a mix of client business growth, technical leadership in municipal conveyance design…",
+    "The appropriately qualified applicant will be a seller/doer and have the opportunity to manage and work with an established team of professional engineers on a variety of water, wastewater…",
+    "Must be a licensed Professional Engineer",
+    "A valid driver’s license is required, along with the ability to pass a Motor Vehicle Records (MVR) check in accordance with company policy"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-19",
    "fxV": 4,
    "firstSeen": "2026-12-19"
   },
@@ -58,6 +58,13 @@
    "checked": "2026-12-19",
    "sk": "chv3btgjm",
    "deg": "B:construction,architecture",
+   "skChecked": "2026-12-19",
+   "pay": [
+    140000,
+    175000,
+    "USD",
+    "year"
+   ],
    "rq": [
     "Review and make relevant comments concerning the terms of the construction agreement, the submitted subcontracts, architectural and engineering design agreements…",
     "Designer's certification of code and ADA compliance",
@@ -65,15 +72,8 @@
     "Requires expert level analytical and quantitative skills with proven experience in developing strategic solutions for a growing matrix-based multi-industry sales environment",
     "Knowledge of the entitlement/permitting process and construction delivery methods and agreements"
    ],
-   "pay": [
-    140000,
-    175000,
-    "USD",
-    "year"
-   ],
-   "skChecked": "2026-12-19",
-   "fxChecked": "2026-12-19",
    "fx": 1,
+   "fxChecked": "2026-12-19",
    "fxV": 4,
    "firstSeen": "2026-12-19"
   },
@@ -94,13 +94,7 @@
    "yrs": 5,
    "yrsMax": 7,
    "deg": "B:business",
-   "rq": [
-    "This position will have the ability to work remotely from anywhere in the United States",
-    "Bachelor’s degree in Business, Supply Chain Management, or a related field",
-    "5 to 7 years of relevant post education experience in a project management role within our industry",
-    "5+ years of supply chain or procurement experience for senior-level consideration",
-    "3+ years of experience in the Power Delivery or Utility sector"
-   ],
+   "skChecked": "2026-12-19",
    "elig": [
     "nosponsor"
    ],
@@ -118,9 +112,15 @@
     "pension",
     "leave"
    ],
-   "skChecked": "2026-12-19",
-   "fxChecked": "2026-12-19",
+   "rq": [
+    "This position will have the ability to work remotely from anywhere in the United States",
+    "Bachelor’s degree in Business, Supply Chain Management, or a related field",
+    "5 to 7 years of relevant post education experience in a project management role within our industry",
+    "5+ years of supply chain or procurement experience for senior-level consideration",
+    "3+ years of experience in the Power Delivery or Utility sector"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-19",
    "fxV": 4,
    "firstSeen": "2026-12-19"
   },
@@ -139,8 +139,8 @@
    "checked": "2026-12-19",
    "sk": "2rsrdzgtfv",
    "skChecked": "2026-12-19",
-   "fxChecked": "2026-12-19",
    "fx": 1,
+   "fxChecked": "2026-12-19",
    "fxV": 4,
    "firstSeen": "2026-12-19"
   },
@@ -160,13 +160,7 @@
    "sk": "9v476zk9nnk",
    "yrs": 3,
    "deg": "B:qs",
-   "rq": [
-    "3+ years' experience in contract administration, ideally within major rail infrastructure projects or projects of similar scale and complexity",
-    "For intermediate-level roles, 5–10 years' overall experience is preferred",
-    "A degree in Cost Management, Quantity Surveying, Engineering, Estimating Management or a related discipline",
-    "Strong communication and interpersonal skills, with the ability to build positive relationships with stakeholders at all levels",
-    "Excellent organisational skills, with the ability to manage competing priorities, coordinate information and prepare accurate project reports"
-   ],
+   "skChecked": "2026-12-19",
    "sector": [
     "rail",
     "water"
@@ -174,9 +168,15 @@
    "ben": [
     "hybrid"
    ],
-   "skChecked": "2026-12-19",
-   "fxChecked": "2026-12-19",
+   "rq": [
+    "3+ years' experience in contract administration, ideally within major rail infrastructure projects or projects of similar scale and complexity",
+    "For intermediate-level roles, 5–10 years' overall experience is preferred",
+    "A degree in Cost Management, Quantity Surveying, Engineering, Estimating Management or a related discipline",
+    "Strong communication and interpersonal skills, with the ability to build positive relationships with stakeholders at all levels",
+    "Excellent organisational skills, with the ability to manage competing priorities, coordinate information and prepare accurate project reports"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-19",
    "fxV": 4,
    "firstSeen": "2026-12-19"
   },
@@ -195,13 +195,7 @@
    "checked": "2026-12-19",
    "sk": "chg9ydhjk",
    "deg": "B:construction,architecture",
-   "rq": [
-    "A work ethic, eagerness to learn, and commitment to delivering high-quality outcomes are essential for this role",
-    "Bachelor’s degree in construction management, architecture, engineering, or a related field",
-    "Membership in relevant professional organizations is preferred",
-    "7 plus years of experience in construction project management or consulting",
-    "Experience with commercial tenant improvement or healthcare construction projects is preferred"
-   ],
+   "skChecked": "2026-12-19",
    "pay": [
     150000,
     190000,
@@ -211,9 +205,15 @@
    "ben": [
     "hybrid"
    ],
-   "skChecked": "2026-12-19",
-   "fxChecked": "2026-12-19",
+   "rq": [
+    "A work ethic, eagerness to learn, and commitment to delivering high-quality outcomes are essential for this role",
+    "Bachelor’s degree in construction management, architecture, engineering, or a related field",
+    "Membership in relevant professional organizations is preferred",
+    "7 plus years of experience in construction project management or consulting",
+    "Experience with commercial tenant improvement or healthcare construction projects is preferred"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-19",
    "fxV": 4,
    "firstSeen": "2026-12-19"
   },
@@ -232,6 +232,13 @@
    "checked": "2026-12-19",
    "sk": "chfa57e36",
    "deg": "B",
+   "skChecked": "2026-12-19",
+   "elig": [
+    "nosponsor"
+   ],
+   "ben": [
+    "hybrid"
+   ],
    "rq": [
     "Onsite work may be required",
     "The selected candidate may be required to report to the clients' offices or project offices as dictated by client's needs and project requirements",
@@ -239,15 +246,8 @@
     "Bachelor's degree and at least five years of related experience and/or training",
     "Proven track record of managing multiple projects in varying stages simultaneously and the ability to deliver under pressure or fast-paced environments is preferred"
    ],
-   "elig": [
-    "nosponsor"
-   ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-19",
-   "fxChecked": "2026-12-19",
    "fx": 1,
+   "fxChecked": "2026-12-19",
    "fxV": 4,
    "firstSeen": "2026-12-19"
   },
@@ -267,6 +267,13 @@
    "sk": "chw1coo3k",
    "yrs": 10,
    "deg": "B:construction,architecture",
+   "skChecked": "2026-12-19",
+   "pay": [
+    100000,
+    140000,
+    "USD",
+    "year"
+   ],
    "rq": [
     "Recognized for service excellence by a broad spectrum of professional organizations and industry publications…",
     "The ideal candidate will be a self-starter, have excellent communication skills, be able to take the initiative and drive activities with limited supervision",
@@ -274,15 +281,8 @@
     "Ability to advise at a strategic level during the project conception stage, including providing advice on the different approaches that can be adopted in order to successfully achieve…",
     "10+ years of experience as a professional Project Manager"
    ],
-   "pay": [
-    100000,
-    140000,
-    "USD",
-    "year"
-   ],
-   "skChecked": "2026-12-19",
-   "fxChecked": "2026-12-19",
    "fx": 1,
+   "fxChecked": "2026-12-19",
    "fxV": 4,
    "firstSeen": "2026-12-19"
   },
@@ -304,6 +304,10 @@
    ],
    "sk": "chg9x4jdc",
    "deg": "B:construction,architecture,business",
+   "skChecked": "2026-12-19",
+   "ben": [
+    "hybrid"
+   ],
    "rq": [
     "The ideal senior project manager will be driven to provide our clients with excellent service",
     "Production of formal project status reports and other reports as required",
@@ -311,12 +315,8 @@
     "Ability to work effectively and collaboratively with the broader team",
     "Proficiency in Excel, Word, PowerPoint, Outlook, Procore, and construction project management tools"
    ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-19",
-   "fxChecked": "2026-12-19",
    "fx": 1,
+   "fxChecked": "2026-12-19",
    "fxV": 4,
    "firstSeen": "2026-12-19"
   },
@@ -339,13 +339,7 @@
    "sk": "ch0jw4umb",
    "yrs": 8,
    "deg": "B:qs,construction",
-   "rq": [
-    "Ability to travel to the St",
-    "Bachelor’s degree in construction management, cost management, quantity surveying, engineering or field related to construction",
-    "Graduate degree in quantity surveying, cost management, construction management, or engineering is preferred",
-    "Minimum 8 years of relevant experience working in a scheduling role in the construction industry",
-    "Practical exposure to network planning structures and techniques, experienced user of Primavera Project Planner 6.0 or above, and Microsoft Project"
-   ],
+   "skChecked": "2026-12-19",
    "pay": [
     170000,
     190000,
@@ -355,9 +349,15 @@
    "ben": [
     "hybrid"
    ],
-   "skChecked": "2026-12-19",
-   "fxChecked": "2026-12-19",
+   "rq": [
+    "Ability to travel to the St",
+    "Bachelor’s degree in construction management, cost management, quantity surveying, engineering or field related to construction",
+    "Graduate degree in quantity surveying, cost management, construction management, or engineering is preferred",
+    "Minimum 8 years of relevant experience working in a scheduling role in the construction industry",
+    "Practical exposure to network planning structures and techniques, experienced user of Primavera Project Planner 6.0 or above, and Microsoft Project"
+   ],
    "fx": 1,
+   "fxChecked": "2026-12-19",
    "fxV": 4,
    "firstSeen": "2026-12-19"
   },
@@ -377,8 +377,8 @@
    "yrs": 15,
    "yrsMax": 20,
    "skChecked": "2026-12-19",
-   "fxChecked": "2026-12-19",
    "fx": 1,
+   "fxChecked": "2026-12-19",
    "fxV": 4,
    "firstSeen": "2026-12-19"
   },
@@ -12577,7 +12577,7 @@
    "firstSeen": "2026-12-15"
   },
   {
-   "id": "larsen-and-toubro-lnt_p_1958993",
+   "id": "larsen-and-toubro-lnt_p_1958992",
    "title": "Planning Engineer",
    "emp": "Larsen & Toubro",
    "type": "Contractor",
@@ -12586,7 +12586,7 @@
    "city": "Ahmedabad",
    "country": "India",
    "region": "Asia Pacific",
-   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_P_1958993",
+   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_P_1958992",
    "posted": "2026-12-15",
    "checked": "2026-12-19",
    "yrs": 5,
@@ -12598,7 +12598,7 @@
    "firstSeen": "2026-12-15"
   },
   {
-   "id": "larsen-and-toubro-lnt_p_1958992",
+   "id": "larsen-and-toubro-lnt_p_1958993",
    "title": "Planning Engineer",
    "emp": "Larsen & Toubro",
    "type": "Contractor",
@@ -12607,7 +12607,7 @@
    "city": "Ahmedabad",
    "country": "India",
    "region": "Asia Pacific",
-   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_P_1958992",
+   "url": "https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_P_1958993",
    "posted": "2026-12-15",
    "checked": "2026-12-19",
    "yrs": 5,
