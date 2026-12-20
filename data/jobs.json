@@ -19,6 +19,13 @@
    ],
    "sk": "13yhse9",
    "deg": "B",
+   "skChecked": "2026-12-20",
+   "elig": [
+    "clearance"
+   ],
+   "ben": [
+    "hybrid"
+   ],
    "rq": [
     "Candidates will be required to be present in our client office for 3 days per week",
     "As a Planner, you have a passion to provide services as required by our clients, which may include",
@@ -26,15 +33,8 @@
     "Functional management of planning personnel within the Turner & Townsend team, conducting mentoring and coaching as required",
     "You have knowledge and proficiency with Primavera (P6) and other planning and resourcing software and can coordinate and work with other teams utilising your multi-disciplinary knowledge"
    ],
-   "elig": [
-    "clearance"
-   ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-20",
-   "fxChecked": "2026-12-20",
    "fx": 1,
+   "fxChecked": "2026-12-20",
    "fxV": 4,
    "firstSeen": "2026-12-20"
   },
@@ -56,6 +56,13 @@
    ],
    "sk": "13yhse9",
    "deg": "B",
+   "skChecked": "2026-12-20",
+   "elig": [
+    "clearance"
+   ],
+   "ben": [
+    "hybrid"
+   ],
    "rq": [
     "Candidates will be required to be present in our client office for 3 days per week",
     "As a Planner, you have a passion to provide services as required by our clients, which may include",
@@ -63,15 +70,8 @@
     "Functional management of planning personnel within the Turner & Townsend team, conducting mentoring and coaching as required",
     "You have knowledge and proficiency with Primavera (P6) and other planning and resourcing software and can coordinate and work with other teams utilising your multi-disciplinary knowledge"
    ],
-   "elig": [
-    "clearance"
-   ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-20",
-   "fxChecked": "2026-12-20",
    "fx": 1,
+   "fxChecked": "2026-12-20",
    "fxV": 4,
    "firstSeen": "2026-12-20"
   },
@@ -93,6 +93,13 @@
    ],
    "sk": "13yhse9",
    "deg": "B",
+   "skChecked": "2026-12-20",
+   "elig": [
+    "clearance"
+   ],
+   "ben": [
+    "hybrid"
+   ],
    "rq": [
     "Candidates will be required to be present in our client office for 3 days per week",
     "As a Planner, you have a passion to provide services as required by our clients, which may include",
@@ -100,11 +107,36 @@
     "Functional management of planning personnel within the Turner & Townsend team, conducting mentoring and coaching as required",
     "You have knowledge and proficiency with Primavera (P6) and other planning and resourcing software and can coordinate and work with other teams utilising your multi-disciplinary knowledge"
    ],
-   "elig": [
-    "clearance"
+   "fx": 1,
+   "fxChecked": "2026-12-20",
+   "fxV": 4,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "wood-34379",
+   "title": "Lead Contracts Specialist",
+   "emp": "Wood",
+   "type": "PMC",
+   "disc": "Contracts",
+   "level": "Manager",
+   "city": "",
+   "country": "Saudi Arabia",
+   "region": "GCC",
+   "url": "https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34379",
+   "posted": "2026-12-20",
+   "checked": "2026-12-20",
+   "sk": "1qdu01t5vt",
+   "yrs": 10,
+   "deg": "B:qs,construction,business",
+   "rq": [
+    "Coordinate with Cost Control and Finance teams regarding payment certifications",
+    "Bachelor's Degree in Engineering, Construction Management, Quantity Surveying, Business Administration, Law, or related discipline",
+    "Minimum 10 years of experience in contract administration and construction contract management",
+    "Experience on EPC, industrial, infrastructure, oil & gas, petrochemical, or mega-projects preferred",
+    "Experience with EPC/EPCM, Lump Sum Turnkey (LSTK), Unit Rate, and Reimbursable contracts"
    ],
-   "ben": [
-    "hybrid"
+   "sector": [
+    "oilgas"
    ],
    "skChecked": "2026-12-20",
    "fxChecked": "2026-12-20",
@@ -128,8 +160,8 @@
    "yrs": 13,
    "yrsMax": 16,
    "skChecked": "2026-12-20",
-   "fxChecked": "2026-12-20",
    "fx": 1,
+   "fxChecked": "2026-12-20",
    "fxV": 4,
    "firstSeen": "2026-12-20"
   },
@@ -44776,35 +44808,6 @@
    "firstSeen": "2026-11-25"
   },
   {
-   "id": "khatib-and-alami-1378441057",
-   "title": "Contracts & Procurement Manager",
-   "emp": "Khatib & Alami",
-   "type": "PMC",
-   "disc": "Contracts",
-   "level": "Manager",
-   "city": "Nasr City",
-   "country": "Egypt",
-   "region": "Africa",
-   "url": "https://careers.khatibalami.com/job/Nasr-City-Contracts-&-Procurement-Manager/1378441057/",
-   "posted": "2026-11-25",
-   "checked": "2026-12-20",
-   "sk": "17ojncpbsw",
-   "yrs": 12,
-   "deg": "B:architecture,business",
-   "skChecked": "2026-11-25",
-   "rq": [
-    "Consider pursuing professional certificates in contract management (e.g., FIDIC and the College of Contract Management), procurement (e.g., CIPS), claims and dispute resolution…",
-    "Bachelor’s degree in engineering, law, business administration, or a related field",
-    "Advanced degree or professional certificate (e.g., MSc., MBA, LLM, FIDIC, CIPS) is preferred",
-    "Deep knowledge of FIDIC and other standard forms of contract",
-    "Experience in preparing tender documents and evaluating bids"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-11-25",
-   "fxV": 4,
-   "firstSeen": "2026-11-25"
-  },
-  {
    "id": "khatib-and-alami-1378440857",
    "title": "Associate Principal - Planning",
    "emp": "Khatib & Alami",
@@ -44827,6 +44830,35 @@
     "Proficiency in Primavera P6 and other project management software tools",
     "Experience in delay analysis and extension-of-time assessment",
     "Proficiency in spoken and written English & Arabic"
+   ],
+   "fx": 1,
+   "fxChecked": "2026-11-25",
+   "fxV": 4,
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "khatib-and-alami-1378441057",
+   "title": "Contracts & Procurement Manager",
+   "emp": "Khatib & Alami",
+   "type": "PMC",
+   "disc": "Contracts",
+   "level": "Manager",
+   "city": "Nasr City",
+   "country": "Egypt",
+   "region": "Africa",
+   "url": "https://careers.khatibalami.com/job/Nasr-City-Contracts-&-Procurement-Manager/1378441057/",
+   "posted": "2026-11-25",
+   "checked": "2026-12-20",
+   "sk": "17ojncpbsw",
+   "yrs": 12,
+   "deg": "B:architecture,business",
+   "skChecked": "2026-11-25",
+   "rq": [
+    "Consider pursuing professional certificates in contract management (e.g., FIDIC and the College of Contract Management), procurement (e.g., CIPS), claims and dispute resolution…",
+    "Bachelor’s degree in engineering, law, business administration, or a related field",
+    "Advanced degree or professional certificate (e.g., MSc., MBA, LLM, FIDIC, CIPS) is preferred",
+    "Deep knowledge of FIDIC and other standard forms of contract",
+    "Experience in preparing tender documents and evaluating bids"
    ],
    "fx": 1,
    "fxChecked": "2026-11-25",
@@ -65575,35 +65607,6 @@
    "fxV": 4,
    "firstSeen": "2026-11-06",
    "ap": 2
-  },
-  {
-   "id": "qiddiya-fa06fcf731",
-   "title": "Senior Manager - Project Management",
-   "emp": "Qiddiya",
-   "type": "Developer",
-   "disc": "Project Management",
-   "level": "Manager",
-   "city": "Riyadh",
-   "country": "Saudi Arabia",
-   "region": "GCC",
-   "url": "https://apply.workable.com/j/FA06FCF731",
-   "posted": "2026-10-05",
-   "checked": "2026-12-20",
-   "sk": "14k47s9clc",
-   "yrs": 7,
-   "deg": "B:pm,business",
-   "skChecked": "2026-11-06",
-   "rq": [
-    "Bachelor's degree in Business Administration, Project Management, Engineering, Management, Marketing, Finance, or a related discipline",
-    "Master's degree (MBA or equivalent) preferred",
-    "PMP (Project Management Professional) certification is mandatory",
-    "Additional certifications such as PRINCE2, PgMP, PMI-ACP, PMO-CP, Agile, or Lean Six Sigma are preferred",
-    "7+ years of experienceof relevant experience in PMO, project, program, or portfolio management, including at least 4 years in a PMO leadership or senior portfolio governance role"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-11-06",
-   "fxV": 4,
-   "firstSeen": "2026-11-06"
   },
   {
    "id": "qiddiya-f781e9da92",
