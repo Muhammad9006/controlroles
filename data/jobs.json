@@ -2,6 +2,79 @@
  "generated": "25 Dec 2026",
  "jobs": [
   {
+   "id": "aecom-744000168974369",
+   "title": "Project Manager - Roads & Highways - Bridges",
+   "emp": "AECOM",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "region": "GCC",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000168974369",
+   "posted": "2026-12-25",
+   "checked": "2026-12-25",
+   "sector": [
+    "roads"
+   ],
+   "sk": "1dw8s3x98k",
+   "yrs": 20,
+   "deg": "B",
+   "rq": [
+    "Demonstrates extensive experience in the planning, design management, construction, and delivery of major roads and highways projects, including expressways, interchanges, bridges…",
+    "Oversees project budgets, cost performance, resource allocation, schedules, procurement strategies, and contractual obligations to achieve financial targets and operational excellence",
+    "A minimum of 20 years of relevant professional experience, including at least 10 years in senior project management or Project Manager positions…",
+    "Proven experience in roads and highways projects is mandatory , with a track record of managing complex infrastructure projects from initiation through construction, commissioning…",
+    "Demonstrates exceptional leadership, commercial acumen, stakeholder management, and strategic decision-making capabilities…"
+   ],
+   "ben": [
+    "medical",
+    "pension",
+    "leave",
+    "training",
+    "shares"
+   ],
+   "skChecked": "2026-12-25",
+   "fxChecked": "2026-12-25",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "aecom-744000168973789",
+   "title": "Construction Manager",
+   "emp": "AECOM",
+   "type": "PMC",
+   "disc": "Project Management",
+   "level": "Manager",
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "region": "GCC",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000168973789",
+   "posted": "2026-12-25",
+   "checked": "2026-12-25",
+   "sk": "1dw6sdu7sw",
+   "deg": "B",
+   "rq": [
+    "Proven construction management experience on major roads, highways, and bridges infrastructure projects is mandatory…"
+   ],
+   "sector": [
+    "water"
+   ],
+   "ben": [
+    "medical",
+    "pension",
+    "leave",
+    "training",
+    "shares"
+   ],
+   "skChecked": "2026-12-25",
+   "fxChecked": "2026-12-25",
+   "fx": 1,
+   "fxV": 4,
+   "firstSeen": "2026-12-25"
+  },
+  {
    "id": "turner-and-townsend-744000168971939",
    "title": "Project Manager (Chinese-speaking)",
    "emp": "Turner & Townsend",
@@ -18,6 +91,10 @@
    "yrs": 3,
    "yrsMax": 5,
    "deg": "B:architecture,pm",
+   "skChecked": "2026-12-25",
+   "ben": [
+    "hybrid"
+   ],
    "rq": [
     "Identifies project delivery resources from pre-qualified lists or through individual project qualification process",
     "Ensures project teams and all consultants are familiar with project goals of scope, time, cost and risk and write the appropriate agreement between the owner and consultants to accomplish…",
@@ -25,12 +102,8 @@
     "Ensures that drawings are co-ordinated so that appropriate scope is defined between consultants of different expertise",
     "Demonstrates ability to identify project risks, develop risk mitigation and contingency plans, and implement action plans to reduce or eliminate project risks"
    ],
-   "ben": [
-    "hybrid"
-   ],
-   "skChecked": "2026-12-25",
-   "fxChecked": "2026-12-25",
    "fx": 1,
+   "fxChecked": "2026-12-25",
    "fxV": 4,
    "firstSeen": "2026-12-25"
   },
@@ -50,6 +123,7 @@
    "sk": "co10nojk0",
    "yrs": 15,
    "deg": "B",
+   "skChecked": "2026-12-25",
    "rq": [
     "This role is required to lead and oversee land and development valuation activities across the portfolio, ensuring the delivery of accurate, independent…",
     "Ensure compliance with applicable valuation standards, including RICS, IVS, and Taqeem requirements, as well as internal governance frameworks",
@@ -57,9 +131,8 @@
     "Professional valuation qualification or certification is preferred (e.g., RICS, Taqeem, or equivalent)",
     "Minimum of 15 years of relevant experience in land valuation, development land valuation, and real estate valuation, with demonstrated experience in large scale master planned developments…"
    ],
-   "skChecked": "2026-12-25",
-   "fxChecked": "2026-12-25",
    "fx": 1,
+   "fxChecked": "2026-12-25",
    "fxV": 4,
    "firstSeen": "2026-12-25",
    "ap": 1
@@ -295,40 +368,6 @@
     "Good command in the use of Microsoft Office (Excel, Word, etc.) and project planning tools such as Microsoft Project",
     "Knowledge of software such as Presto, Cost-It and BIM 5D tools",
     "Fluency in English and Spanish, both verbal and written will be essential for this role"
-   ],
-   "fx": 1,
-   "fxChecked": "2026-12-24",
-   "fxV": 4,
-   "firstSeen": "2026-12-24"
-  },
-  {
-   "id": "aecom-744000168887499",
-   "title": "Construction Manager",
-   "emp": "AECOM",
-   "type": "PMC",
-   "disc": "Project Management",
-   "level": "Manager",
-   "city": "Riyadh",
-   "country": "Saudi Arabia",
-   "region": "GCC",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000168887499",
-   "posted": "2026-12-24",
-   "checked": "2026-12-25",
-   "sk": "1dw6sdu7sw",
-   "deg": "B",
-   "skChecked": "2026-12-24",
-   "sector": [
-    "water"
-   ],
-   "ben": [
-    "medical",
-    "pension",
-    "leave",
-    "training",
-    "shares"
-   ],
-   "rq": [
-    "Proven construction management experience on major roads, highways, and bridges infrastructure projects is mandatory…"
    ],
    "fx": 1,
    "fxChecked": "2026-12-24",
@@ -9750,7 +9789,7 @@
    "fxChecked": "2026-12-21",
    "fxV": 4,
    "firstSeen": "2026-12-21",
-   "ap": 17
+   "ap": 18
   },
   {
    "id": "aecom-744000168201199",
